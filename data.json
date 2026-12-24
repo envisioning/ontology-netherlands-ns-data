@@ -4394,7 +4394,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-24T13:40:43.675Z",
+  "built_at": "2026-12-24T16:47:01.822Z",
   "implications": [
     {
       "id": "imp-acm-arriva-paris-comp",
@@ -5108,7 +5108,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-ns",
-    "checked_at": "2026-12-24T13:40:43.656Z",
+    "checked_at": "2026-12-24T16:47:01.811Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -6205,6 +6205,216 @@
         }
       ]
     },
+    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
+      "level": 9,
+      "explainer": "biometric-e-gates",
+      "explainer_text": {
+        "headline": "The gate stays locked until a live face matches the one on record.",
+        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
+      },
+      "description": [
+        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
+        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
+        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1963-01-30",
+          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1966",
+          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofinformation.com/detail.php?id=2126",
+            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1993-05",
+          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
+            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-06",
+          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
+            "title": "Iris scanning for air travellers"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-03",
+          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
+            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
+      "level": 7,
+      "explainer": "autonomous-fleet-orchestration-software",
+      "explainer_text": {
+        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
+        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
+      },
+      "description": [
+        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
+        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
+        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-05-15",
+          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6799100",
+            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
+            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
+      "level": 9,
+      "explainer": "autonomous-haulage-systems",
+      "explainer_text": {
+        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
+        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
+      },
+      "description": [
+        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
+        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
+        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1976-10-18",
+          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/JPS628802B2/en",
+            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992-08",
+          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
+            "title": "Development of offroad unmanned dump truck navigation system"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
+            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-01",
+          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
+            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2022-09",
+          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
+            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
+          }
+        }
+      ]
+    },
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
       "explainer": "floating-homes-for-climate-adaptation",
@@ -6270,110 +6480,6 @@
         }
       ]
     },
-    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
-      "level": 5,
-      "explainer": "autonomous-infrastructure-maintenance",
-      "explainer_text": {
-        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
-        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
-      },
-      "description": [
-        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
-        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1991",
-          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
-            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-01",
-          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
-            "title": "Safer, Faster Road Repair"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2024-03-06",
-          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
-            "title": "UK council deploys world's first pothole fixing robot"
-          }
-        }
-      ]
-    },
-    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
-      "level": 6,
-      "explainer": "generative-mine-design-software",
-      "explainer_text": {
-        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
-        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
-      },
-      "description": [
-        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
-        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
-        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1993-04",
-          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
-          "confidence": "low",
-          "source": {
-            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
-            "title": "Open-pit design and scheduling by use of genetic algorithms"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
-      "level": 7,
-      "explainer": "autonomous-fleet-orchestration-software",
-      "explainer_text": {
-        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
-        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
-      },
-      "description": [
-        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
-        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
-        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-05-15",
-          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6799100",
-            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
-            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
-          }
-        }
-      ]
-    },
     "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
       "level": 8,
       "explainer": "ai-transit-signal-priority-adaptive-countdowns",
@@ -6415,6 +6521,61 @@
           "source": {
             "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
             "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
+        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
+        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
           }
         }
       ]
@@ -6480,61 +6641,6 @@
           "source": {
             "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
             "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ]
-    },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
-      "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
-      },
-      "description": [
-        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
-        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
-        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
           }
         }
       ]
@@ -6626,177 +6732,71 @@
         }
       ]
     },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
+    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
+      "level": 5,
+      "explainer": "autonomous-infrastructure-maintenance",
       "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
+        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
       },
       "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
-    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
-      "level": 9,
-      "explainer": "biometric-e-gates",
-      "explainer_text": {
-        "headline": "The gate stays locked until a live face matches the one on record.",
-        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
-      },
-      "description": [
-        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
-        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
-        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1963-01-30",
-          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1966",
-          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.historyofinformation.com/detail.php?id=2126",
-            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1993-05",
-          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
-            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-06",
-          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
-            "title": "Iris scanning for air travellers"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-03",
-          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
-            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
-      "level": 9,
-      "explainer": "autonomous-haulage-systems",
-      "explainer_text": {
-        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
-        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
-      },
-      "description": [
-        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
-        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
-        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
+        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
+        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1976-10-18",
-          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
-          "confidence": "medium",
+          "reached_on": "1991",
+          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
+          "confidence": "high",
           "source": {
-            "url": "https://patents.google.com/patent/JPS628802B2/en",
-            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
+            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
+            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
           }
         },
         {
-          "level": 6,
-          "reached_on": "1992-08",
-          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
+          "level": 4,
+          "reached_on": "1992-01",
+          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
-            "title": "Development of offroad unmanned dump truck navigation system"
+            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
+            "title": "Safer, Faster Road Repair"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
-          "confidence": "medium",
+          "level": 5,
+          "reached_on": "2024-03-06",
+          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
+          "confidence": "high",
           "source": {
-            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
-            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
+            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
+            "title": "UK council deploys world's first pothole fixing robot"
           }
-        },
+        }
+      ]
+    },
+    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
+      "level": 6,
+      "explainer": "generative-mine-design-software",
+      "explainer_text": {
+        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
+        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
+      },
+      "description": [
+        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
+        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
+        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
+      ],
+      "history": [
         {
-          "level": 8,
-          "reached_on": "2008-01",
-          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
-          "confidence": "medium",
+          "level": 3,
+          "reached_on": "1993-04",
+          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
+          "confidence": "low",
           "source": {
-            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
-            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2022-09",
-          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
-            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
+            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
+            "title": "Open-pit design and scheduling by use of genetic algorithms"
           }
         }
       ]
