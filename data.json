@@ -5424,6 +5424,15 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
+      "explainer_text": {
+        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
+        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
+      },
+      "description": [
+        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
+        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
+        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+      ],
       "history": [
         {
           "level": 1,
@@ -5480,6 +5489,15 @@
     "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
       "level": 8,
       "explainer": "digital-curb-management",
+      "explainer_text": {
+        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
+        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
+      },
+      "description": [
+        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
+        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
+        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
+      ],
       "history": [
         {
           "level": 2,
@@ -5612,6 +5630,15 @@
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
+      "explainer_text": {
+        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
+        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
+      },
+      "description": [
+        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
+        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
+        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
+      ],
       "history": [
         {
           "level": 3,
@@ -5658,6 +5685,15 @@
     "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
       "level": 7,
       "explainer": "digital-twin-mobility",
+      "explainer_text": {
+        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
+        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+      },
+      "description": [
+        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
+        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
+        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
+      ],
       "history": [
         {
           "level": 1,
@@ -5801,6 +5837,15 @@
     "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
       "explainer": "mobility-as-a-service-superapps",
+      "explainer_text": {
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
+      },
+      "description": [
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+      ],
       "history": [
         {
           "level": 1,
@@ -5869,6 +5914,15 @@
     "tech:predictive-maintenance-ai-f38009de-401b-49ae-bb83-cce834a56dcd": {
       "level": 9,
       "explainer": "predictive-maintenance-ai",
+      "explainer_text": {
+        "headline": "A wearing machine shakes differently, and a model reads that change to forecast the failure.",
+        "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
+      },
+      "description": [
+        "Predictive maintenance AI uses machine learning to analyze equipment sensor data and forecast failures before they occur. Models are trained on historical failure patterns plus real-time sensor data, from vibration sensors, thermal imaging, acoustic monitors, oil analysis and telemetry. Sensor inputs include vibration, acoustic signatures, temperature and pressure data. The systems detect early signs of equipment degradation and subtle patterns that indicate developing problems. Advanced implementations use anomaly detection, time-series forecasting and classification to diagnose failure modes. The technology also integrates with CMMS to automate work order generation and optimize maintenance schedules.",
+        "Traditional maintenance is either reactive or time-based preventive: reactive maintenance leads to catastrophic failures, and time-based maintenance wastes parts that still have remaining life. Unplanned equipment failures cause production downtime, emergency repairs and safety risks. Predictive maintenance lets operators schedule maintenance proactively during planned downtime instead of reactively. It enables a shift from reactive or time-based maintenance to condition-based and predictive maintenance. Condition-based strategies extend equipment lifespan, cut spare parts inventory costs and let crews plan work.",
+        "As of 2026, manufacturers, utilities and transportation companies are deploying these systems. Early adopters report significant improvements in asset availability. Equipment makers embed sensors and connectivity in new machinery, while retrofit solutions serve legacy assets. Cloud-based platforms offer predictive maintenance as a service, which lowers barriers for mid-sized operators. Digital twin simulations and edge computing analysis on the equipment are evolving parts of the technology. The main limit is cost, since the technology requires significant investment in sensors, data infrastructure and expertise."
+      ],
       "history": [
         {
           "level": 1,
@@ -6074,274 +6128,80 @@
         }
       ]
     },
-    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {},
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
+    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
+      "level": 8,
+      "explainer": "mobility-as-a-service-superapps",
       "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
-        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
-        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
-        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ]
-    },
-    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
-      "level": 6,
-      "explainer": "generative-mine-design-software",
-      "explainer_text": {
-        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
-        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
-      },
-      "description": [
-        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
-        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
-        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1993-04",
-          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
-          "confidence": "low",
-          "source": {
-            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
-            "title": "Open-pit design and scheduling by use of genetic algorithms"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
-      "level": 7,
-      "explainer": "autonomous-fleet-orchestration-software",
-      "explainer_text": {
-        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
-        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
-      },
-      "description": [
-        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
-        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
-        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-05-15",
-          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6799100",
-            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
-            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
-          }
-        }
-      ]
-    },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
-        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
-        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ]
-    },
-    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
-      "level": 8,
-      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
-      "explainer_text": {
-        "headline": "The traffic signal holds its green for a bus that is still on the way.",
-        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
-      },
-      "description": [
-        "AI Transit Signal Priority (TSP) and Adaptive Countdowns leverage cloud-connected traffic signal controllers to dynamically adjust signal timings. These systems analyze real-time data, including vehicle telemetry and predictive arrival algorithms, to extend green light phases for approaching buses, trams, and emergency vehicles. This prioritization is achieved without significantly disrupting cross-traffic flow.",
-        "Paired with connected-vehicle technology that broadcasts signal phase and timing (SPaT) countdowns, these systems offer substantial benefits. They can reduce transit travel times by 10–25% and enhance schedule reliability, providing these improvements at a lower cost compared to major infrastructure upgrades. The integration of AI and cloud computing allows for sophisticated, real-time traffic management.",
-        "Cities across North America and Europe are actively deploying these cloud-native TSP platforms, particularly along major municipal bus corridors. While the technology is mature and proven in operational settings, ongoing development focuses on expanding integration with broader smart city initiatives and optimizing algorithms for diverse urban traffic conditions."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2008-10",
-          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its.berkeley.edu/node/2747",
-            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-07",
-          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
-            "title": "Calif. city launches new smart signal priority system for mass transit"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07",
-          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
-            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
           "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
           "confidence": "low",
           "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
           }
         },
         {
           "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
+          "reached_on": "2015-05",
+          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
+          "confidence": "low",
           "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
+            "url": "https://smartcity.wien.gv.at/en/smile-2",
+            "title": "SMILE"
           }
         },
         {
           "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
         }
       ]
     },
@@ -6454,6 +6314,231 @@
         }
       ]
     },
+    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
+      "level": 6,
+      "explainer": "generative-mine-design-software",
+      "explainer_text": {
+        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
+        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
+      },
+      "description": [
+        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
+        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
+        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1993-04",
+          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
+          "confidence": "low",
+          "source": {
+            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
+            "title": "Open-pit design and scheduling by use of genetic algorithms"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
+      "level": 7,
+      "explainer": "autonomous-fleet-orchestration-software",
+      "explainer_text": {
+        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
+        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
+      },
+      "description": [
+        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
+        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
+        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-05-15",
+          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6799100",
+            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
+            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
+          }
+        }
+      ]
+    },
+    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
+      "level": 8,
+      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+      "explainer_text": {
+        "headline": "The traffic signal holds its green for a bus that is still on the way.",
+        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+      },
+      "description": [
+        "AI Transit Signal Priority (TSP) and Adaptive Countdowns leverage cloud-connected traffic signal controllers to dynamically adjust signal timings. These systems analyze real-time data, including vehicle telemetry and predictive arrival algorithms, to extend green light phases for approaching buses, trams, and emergency vehicles. This prioritization is achieved without significantly disrupting cross-traffic flow.",
+        "Paired with connected-vehicle technology that broadcasts signal phase and timing (SPaT) countdowns, these systems offer substantial benefits. They can reduce transit travel times by 10–25% and enhance schedule reliability, providing these improvements at a lower cost compared to major infrastructure upgrades. The integration of AI and cloud computing allows for sophisticated, real-time traffic management.",
+        "Cities across North America and Europe are actively deploying these cloud-native TSP platforms, particularly along major municipal bus corridors. While the technology is mature and proven in operational settings, ongoing development focuses on expanding integration with broader smart city initiatives and optimizing algorithms for diverse urban traffic conditions."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2008-10",
+          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its.berkeley.edu/node/2747",
+            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-07",
+          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
+            "title": "Calif. city launches new smart signal priority system for mass transit"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07",
+          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
+            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "level": 7,
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      },
+      "description": [
+        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
+        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
+        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
+            "title": "Passive daytime radiative cooling"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1967-03-21",
+          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US3310102A/en",
+            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1972",
+          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
+            "title": "Investigation of porous pavements for urban runoff control"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1980-11",
+          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6541558",
+            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12",
+          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
+        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
+        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
+          }
+        }
+      ]
+    },
     "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
       "level": 8,
       "explainer": "digital-twin-cities-regions",
@@ -6538,6 +6623,51 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
         }
       ]
     },
