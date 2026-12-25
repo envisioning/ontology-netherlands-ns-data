@@ -5424,15 +5424,6 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
-      "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
-      },
-      "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
-      ],
       "history": [
         {
           "level": 1,
@@ -5489,15 +5480,6 @@
     "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
       "level": 8,
       "explainer": "digital-curb-management",
-      "explainer_text": {
-        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
-        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
-      },
-      "description": [
-        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
-        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
-        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
-      ],
       "history": [
         {
           "level": 2,
@@ -5630,15 +5612,6 @@
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
-      ],
       "history": [
         {
           "level": 3,
@@ -5685,15 +5658,6 @@
     "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
       "level": 7,
       "explainer": "digital-twin-mobility",
-      "explainer_text": {
-        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
-        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
-      },
-      "description": [
-        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
-        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
-        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
-      ],
       "history": [
         {
           "level": 1,
@@ -5837,15 +5801,6 @@
     "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
       "explainer": "mobility-as-a-service-superapps",
-      "explainer_text": {
-        "headline": "One app joins separate transport operators into a single trip with a single payment.",
-        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
-      },
-      "description": [
-        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
-        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
-        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
-      ],
       "history": [
         {
           "level": 1,
@@ -5914,15 +5869,6 @@
     "tech:predictive-maintenance-ai-f38009de-401b-49ae-bb83-cce834a56dcd": {
       "level": 9,
       "explainer": "predictive-maintenance-ai",
-      "explainer_text": {
-        "headline": "A wearing machine shakes differently, and a model reads that change to forecast the failure.",
-        "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
-      },
-      "description": [
-        "Predictive maintenance AI uses machine learning to analyze equipment sensor data and forecast failures before they occur. Models are trained on historical failure patterns plus real-time sensor data, from vibration sensors, thermal imaging, acoustic monitors, oil analysis and telemetry. Sensor inputs include vibration, acoustic signatures, temperature and pressure data. The systems detect early signs of equipment degradation and subtle patterns that indicate developing problems. Advanced implementations use anomaly detection, time-series forecasting and classification to diagnose failure modes. The technology also integrates with CMMS to automate work order generation and optimize maintenance schedules.",
-        "Traditional maintenance is either reactive or time-based preventive: reactive maintenance leads to catastrophic failures, and time-based maintenance wastes parts that still have remaining life. Unplanned equipment failures cause production downtime, emergency repairs and safety risks. Predictive maintenance lets operators schedule maintenance proactively during planned downtime instead of reactively. It enables a shift from reactive or time-based maintenance to condition-based and predictive maintenance. Condition-based strategies extend equipment lifespan, cut spare parts inventory costs and let crews plan work.",
-        "As of 2026, manufacturers, utilities and transportation companies are deploying these systems. Early adopters report significant improvements in asset availability. Equipment makers embed sensors and connectivity in new machinery, while retrofit solutions serve legacy assets. Cloud-based platforms offer predictive maintenance as a service, which lowers barriers for mid-sized operators. Digital twin simulations and edge computing analysis on the equipment are evolving parts of the technology. The main limit is cost, since the technology requires significant investment in sensors, data infrastructure and expertise."
-      ],
       "history": [
         {
           "level": 1,
@@ -6128,293 +6074,7 @@
         }
       ]
     },
-    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
-      "level": 8,
-      "explainer": "mobility-as-a-service-superapps",
-      "explainer_text": {
-        "headline": "One app joins separate transport operators into a single trip with a single payment.",
-        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
-      },
-      "description": [
-        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
-        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
-        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996",
-          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
-            "title": "Mobility as a service"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-05",
-          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
-          "confidence": "low",
-          "source": {
-            "url": "https://smartcity.wien.gv.at/en/smile-2",
-            "title": "SMILE"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-10",
-          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
-            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
-        },
-        {
-          "year": 2024,
-          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
-        },
-        {
-          "year": 2025,
-          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
-        }
-      ]
-    },
-    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
-      "level": 9,
-      "explainer": "biometric-e-gates",
-      "explainer_text": {
-        "headline": "The gate stays locked until a live face matches the one on record.",
-        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
-      },
-      "description": [
-        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
-        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
-        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1963-01-30",
-          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1966",
-          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.historyofinformation.com/detail.php?id=2126",
-            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1993-05",
-          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
-            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-06",
-          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
-            "title": "Iris scanning for air travellers"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-03",
-          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
-            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
-      "level": 7,
-      "explainer": "autonomous-fleet-orchestration-software",
-      "explainer_text": {
-        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
-        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
-      },
-      "description": [
-        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
-        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
-        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-05-15",
-          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6799100",
-            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
-            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
-      "level": 9,
-      "explainer": "autonomous-haulage-systems",
-      "explainer_text": {
-        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
-        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
-      },
-      "description": [
-        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
-        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
-        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1976-10-18",
-          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/JPS628802B2/en",
-            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992-08",
-          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
-            "title": "Development of offroad unmanned dump truck navigation system"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
-            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-01",
-          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
-            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2022-09",
-          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
-            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
-          }
-        }
-      ]
-    },
+    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {},
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
       "explainer": "floating-homes-for-climate-adaptation",
@@ -6476,51 +6136,6 @@
           "source": {
             "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
             "title": "Amphibious housing in Maasbommel, the Netherlands"
-          }
-        }
-      ]
-    },
-    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
-      "level": 8,
-      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
-      "explainer_text": {
-        "headline": "The traffic signal holds its green for a bus that is still on the way.",
-        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
-      },
-      "description": [
-        "AI Transit Signal Priority (TSP) and Adaptive Countdowns leverage cloud-connected traffic signal controllers to dynamically adjust signal timings. These systems analyze real-time data, including vehicle telemetry and predictive arrival algorithms, to extend green light phases for approaching buses, trams, and emergency vehicles. This prioritization is achieved without significantly disrupting cross-traffic flow.",
-        "Paired with connected-vehicle technology that broadcasts signal phase and timing (SPaT) countdowns, these systems offer substantial benefits. They can reduce transit travel times by 10–25% and enhance schedule reliability, providing these improvements at a lower cost compared to major infrastructure upgrades. The integration of AI and cloud computing allows for sophisticated, real-time traffic management.",
-        "Cities across North America and Europe are actively deploying these cloud-native TSP platforms, particularly along major municipal bus corridors. While the technology is mature and proven in operational settings, ongoing development focuses on expanding integration with broader smart city initiatives and optimizing algorithms for diverse urban traffic conditions."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2008-10",
-          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its.berkeley.edu/node/2747",
-            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-07",
-          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
-            "title": "Calif. city launches new smart signal priority system for mass transit"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07",
-          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
-            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
           }
         }
       ]
@@ -6645,6 +6260,41 @@
         }
       ]
     },
+    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
+      "level": 7,
+      "explainer": "autonomous-fleet-orchestration-software",
+      "explainer_text": {
+        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
+        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
+      },
+      "description": [
+        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
+        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
+        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-05-15",
+          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6799100",
+            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
+            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
+          }
+        }
+      ]
+    },
     "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
       "level": 8,
       "explainer": "digital-twin-cities-regions",
@@ -6732,6 +6382,186 @@
         }
       ]
     },
+    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
+      "level": 6,
+      "explainer": "generative-mine-design-software",
+      "explainer_text": {
+        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
+        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
+      },
+      "description": [
+        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
+        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
+        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1993-04",
+          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
+          "confidence": "low",
+          "source": {
+            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
+            "title": "Open-pit design and scheduling by use of genetic algorithms"
+          }
+        }
+      ]
+    },
+    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
+      "level": 8,
+      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+      "explainer_text": {
+        "headline": "The traffic signal holds its green for a bus that is still on the way.",
+        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+      },
+      "description": [
+        "AI Transit Signal Priority (TSP) and Adaptive Countdowns leverage cloud-connected traffic signal controllers to dynamically adjust signal timings. These systems analyze real-time data, including vehicle telemetry and predictive arrival algorithms, to extend green light phases for approaching buses, trams, and emergency vehicles. This prioritization is achieved without significantly disrupting cross-traffic flow.",
+        "Paired with connected-vehicle technology that broadcasts signal phase and timing (SPaT) countdowns, these systems offer substantial benefits. They can reduce transit travel times by 10–25% and enhance schedule reliability, providing these improvements at a lower cost compared to major infrastructure upgrades. The integration of AI and cloud computing allows for sophisticated, real-time traffic management.",
+        "Cities across North America and Europe are actively deploying these cloud-native TSP platforms, particularly along major municipal bus corridors. While the technology is mature and proven in operational settings, ongoing development focuses on expanding integration with broader smart city initiatives and optimizing algorithms for diverse urban traffic conditions."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2008-10",
+          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its.berkeley.edu/node/2747",
+            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-07",
+          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
+            "title": "Calif. city launches new smart signal priority system for mass transit"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07",
+          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
+            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
+    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
+      "level": 9,
+      "explainer": "biometric-e-gates",
+      "explainer_text": {
+        "headline": "The gate stays locked until a live face matches the one on record.",
+        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
+      },
+      "description": [
+        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
+        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
+        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1963-01-30",
+          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1966",
+          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofinformation.com/detail.php?id=2126",
+            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1993-05",
+          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
+            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-06",
+          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
+            "title": "Iris scanning for air travellers"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-03",
+          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
+            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
     "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
       "level": 5,
       "explainer": "autonomous-infrastructure-maintenance",
@@ -6776,27 +6606,67 @@
         }
       ]
     },
-    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
-      "level": 6,
-      "explainer": "generative-mine-design-software",
+    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
+      "level": 9,
+      "explainer": "autonomous-haulage-systems",
       "explainer_text": {
-        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
-        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
+        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
+        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
       },
       "description": [
-        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
-        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
-        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
+        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
+        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
+        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "1993-04",
-          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
-          "confidence": "low",
+          "level": 2,
+          "reached_on": "1976-10-18",
+          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
+          "confidence": "medium",
           "source": {
-            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
-            "title": "Open-pit design and scheduling by use of genetic algorithms"
+            "url": "https://patents.google.com/patent/JPS628802B2/en",
+            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992-08",
+          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
+            "title": "Development of offroad unmanned dump truck navigation system"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
+            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-01",
+          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
+            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2022-09",
+          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
+            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
           }
         }
       ]
