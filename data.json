@@ -8,7 +8,7 @@
     "url": "https://www.ns.nl/en",
     "locale": "en",
     "sector": "Passenger rail operator",
-    "summary": "NS is the principal passenger railway operator in the Netherlands, running domestic Intercity and Sprinter services under the main rail network concession alongside international links and station services. This map links outside changes in infrastructure, fares, regulation and cross-border competition to the parts of NS they touch. It is an independent map from public pages. NS did not make it or check it.",
+    "summary": "NS is the main passenger railway operator in the Netherlands. It runs the domestic Intercity and Sprinter trains, international trains and station services. This map links outside changes in infrastructure, fares, regulation and cross-border competition to the parts of NS they touch. It is an independent map from public pages. NS did not make it or check it.",
     "latest_read": {
       "sentences": [
         {
@@ -78,7 +78,7 @@
   "translations": {
     "nl": {
       "Passenger rail operator": "Personenvervoerder per spoor",
-      "NS is the principal passenger railway operator in the Netherlands, running domestic Intercity and Sprinter services under the main rail network concession alongside international links and station services. This map links outside changes in infrastructure, fares, regulation and cross-border competition to the parts of NS they touch. It is an independent map from public pages. NS did not make it or check it.": "NS is de belangrijkste personenvervoerder per spoor in Nederland en rijdt binnenlandse Intercity- en Sprinterdiensten onder de hoofdrailnetconcessie, naast internationale verbindingen en stationsdiensten. Deze kaart koppelt veranderingen van buiten in infrastructuur, tarieven, regelgeving en grensoverschrijdende concurrentie aan de onderdelen van NS die ze raken. Dit is een onafhankelijke kaart op basis van openbare pagina's. NS heeft deze niet gemaakt of gecontroleerd.",
+      "NS is the main passenger railway operator in the Netherlands. It runs the domestic Intercity and Sprinter trains, international trains and station services. This map links outside changes in infrastructure, fares, regulation and cross-border competition to the parts of NS they touch. It is an independent map from public pages. NS did not make it or check it.": "NS is de grootste reizigersvervoerder per spoor in Nederland. NS rijdt de binnenlandse Intercity's en Sprinters en internationale treinen, en verzorgt diensten op stations. Deze kaart koppelt veranderingen van buiten in infrastructuur, tarieven, regels en concurrentie over de grens aan de delen van NS die ze raken. Dit is een onafhankelijke kaart op basis van openbare pagina's. NS heeft de kaart niet gemaakt en niet gecontroleerd.",
       "This is an independent map from public pages. NS did not make it, check it or approve it.": "Dit is een onafhankelijke kaart op basis van openbare pagina's. NS heeft deze niet gemaakt, gecontroleerd of goedgekeurd.",
       "How outside changes link to NS's units and concession goals is our reading from published reports and Dutch rail news.": "Hoe veranderingen van buiten aansluiten op de bedrijfsonderdelen en concessiedoelen van NS is onze lezing op basis van gepubliceerde verslagen en Nederlands spoornieuws.",
       "ProRail faces hundreds of millions in budget cuts with little maintenance room left, while traffic-control shortages, 35 halted escalators and an eight-day Rotterdam cable fire strained daily reliability.": "ProRail staat voor honderden miljoenen euro's aan bezuinigingen met weinig onderhoudsruimte over, terwijl tekorten bij de verkeersleiding, 35 stilgezette roltrappen en een achtdaagse kabelbrand bij Rotterdam de dagelijkse betrouwbaarheid onder druk zetten.",
@@ -4394,7 +4394,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-24T16:47:01.822Z",
+  "built_at": "2026-12-25T21:11:03.409Z",
   "implications": [
     {
       "id": "imp-acm-arriva-paris-comp",
@@ -5108,7 +5108,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-ns",
-    "checked_at": "2026-12-24T16:47:01.811Z",
+    "checked_at": "2026-12-25T21:11:03.376Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -5421,9 +5421,105 @@
         }
       ]
     },
+    "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
+      "level": 8,
+      "explainer": "floating-homes-for-climate-adaptation",
+      "explainer_text": {
+        "headline": "A buoyant base lets the home ride up on a flood that would fill a fixed house.",
+        "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
+      },
+      "description": [
+        "Floating homes represent an emerging strategy for urban adaptation to climate change, specifically addressing rising sea levels and increased flood risks. These structures are anchored but designed to float, allowing them to rise and fall with fluctuating water levels. This design inherently enhances urban resilience and offers a novel model for sustainable living, potentially enabling multifunctional use of waterfront spaces.",
+        "The Netherlands is a pioneer in this field, with projects like Amsterdam's Schoonschip demonstrating the viability of floating communities. These homes are typically constructed using conventional materials like timber and steel, and often integrate energy-efficient technologies such as solar panels and heat pumps. Firms like Waterstudio are actively designing various floating structures, including homes, offices, and schools.",
+        "Despite progress, challenges remain, particularly concerning the integration of infrastructure and the long-term effects of severe weather events. Nevertheless, floating homes align with broader climate adaptation goals and are attracting global interest, suggesting a potential future for urban development in flood-prone regions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1994-09-20",
+          "event": "US patent 5,347,949 'Landlocked floating house' (filed 1993-11-08) describes a factory-built house on piers with a foam float underneath, so it floats in floodwater and is held by telescoping piers.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5347949",
+            "title": "US5347949A - Landlocked floating house"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1998",
+          "event": "Dura Vermeer, Factor Architecten and Boiten began designing floating and amphibious flood-adaptive houses for Maasbommel on the Maas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2004-05-07",
+          "event": "Dura Vermeer's Maasbommel houses were built as full units: wood on a hollow concrete base, tied to mooring posts with sliding rings and flexible utility pipes, so they rise with floodwater. The first residents were about to move in.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.nbcnews.com/id/wbna4852739",
+            "title": "These homes are built for climate change (AP, 2004-05-07)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Maasbommel: 14 floating and 32 amphibious houses completed and occupied beside the Maas as a Dutch government flood-adaptation experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2005",
+          "event": "Maasbommel houses were sold to buyers at about 320,000 euros each with a 15-year guarantee on floating ability.",
+          "confidence": "low",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Floating ocean cities provide a potential solution to rising sea levels and scarce available land.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-668"
+        },
+        {
+          "year": 2024,
+          "statement": "The Institute for Economics and Peace predicts that by 2050, more than 1 billion people may have to deal with inadequate infrastructure due to sea-level rise.",
+          "verdict": null,
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-366"
+        }
+      ]
+    },
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
+      "explainer_text": {
+        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
+        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
+      },
+      "description": [
+        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
+        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
+        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+      ],
       "history": [
         {
           "level": 1,
@@ -5480,6 +5576,15 @@
     "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
       "level": 8,
       "explainer": "digital-curb-management",
+      "explainer_text": {
+        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
+        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
+      },
+      "description": [
+        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
+        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
+        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
+      ],
       "history": [
         {
           "level": 2,
@@ -5522,6 +5627,93 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+        }
+      ]
+    },
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
+      "explainer_text": {
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+      },
+      "description": [
+        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
+        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
+        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     },
@@ -5609,9 +5801,125 @@
         }
       ]
     },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "level": 7,
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      },
+      "description": [
+        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
+        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
+        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
+            "title": "Passive daytime radiative cooling"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1967-03-21",
+          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US3310102A/en",
+            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1972",
+          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
+            "title": "Investigation of porous pavements for urban runoff control"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1980-11",
+          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6541558",
+            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12",
+          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Hybrid Urban Systems",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
+      "explainer_text": {
+        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
+        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
+      },
+      "description": [
+        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
+        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
+        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
+      ],
       "history": [
         {
           "level": 3,
@@ -5653,11 +5961,42 @@
             "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
+        },
+        {
+          "year": 2015,
+          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
+        }
       ]
     },
     "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
       "level": 7,
       "explainer": "digital-twin-mobility",
+      "explainer_text": {
+        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
+        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+      },
+      "description": [
+        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
+        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
+        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
+      ],
       "history": [
         {
           "level": 1,
@@ -5798,9 +6137,95 @@
         }
       ]
     },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
+        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
+        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
+        }
+      ]
+    },
     "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
       "explainer": "mobility-as-a-service-superapps",
+      "explainer_text": {
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
+      },
+      "description": [
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+      ],
       "history": [
         {
           "level": 1,
@@ -5869,6 +6294,15 @@
     "tech:predictive-maintenance-ai-f38009de-401b-49ae-bb83-cce834a56dcd": {
       "level": 9,
       "explainer": "predictive-maintenance-ai",
+      "explainer_text": {
+        "headline": "A wearing machine shakes differently, and a model reads that change to forecast the failure.",
+        "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
+      },
+      "description": [
+        "Predictive maintenance AI uses machine learning to analyze equipment sensor data and forecast failures before they occur. Models are trained on historical failure patterns plus real-time sensor data, from vibration sensors, thermal imaging, acoustic monitors, oil analysis and telemetry. Sensor inputs include vibration, acoustic signatures, temperature and pressure data. The systems detect early signs of equipment degradation and subtle patterns that indicate developing problems. Advanced implementations use anomaly detection, time-series forecasting and classification to diagnose failure modes. The technology also integrates with CMMS to automate work order generation and optimize maintenance schedules.",
+        "Traditional maintenance is either reactive or time-based preventive: reactive maintenance leads to catastrophic failures, and time-based maintenance wastes parts that still have remaining life. Unplanned equipment failures cause production downtime, emergency repairs and safety risks. Predictive maintenance lets operators schedule maintenance proactively during planned downtime instead of reactively. It enables a shift from reactive or time-based maintenance to condition-based and predictive maintenance. Condition-based strategies extend equipment lifespan, cut spare parts inventory costs and let crews plan work.",
+        "As of 2026, manufacturers, utilities and transportation companies are deploying these systems. Early adopters report significant improvements in asset availability. Equipment makers embed sensors and connectivity in new machinery, while retrofit solutions serve legacy assets. Cloud-based platforms offer predictive maintenance as a service, which lowers barriers for mid-sized operators. Digital twin simulations and edge computing analysis on the equipment are evolving parts of the technology. The main limit is cost, since the technology requires significant investment in sensors, data infrastructure and expertise."
+      ],
       "history": [
         {
           "level": 1,
@@ -6005,6 +6439,38 @@
             "title": "Digital Twin-Based Industrial Operator Training Platforms Market"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Whether it’s training autonomous systems in virtual environments, helping consumers shop with 3D visuals, or scaling tomorrow’s workforce via simulations, I think game tech will infuse every sector in 2025.",
+          "verdict": null,
+          "about": {
+            "title": "Game technology in non-game industries",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-041"
+        },
+        {
+          "year": 2024,
+          "statement": "Virtual reality enables immersive job training simulations across industries from retail to medicine, with measurable improvements in information retention and role comprehension.",
+          "verdict": null,
+          "about": {
+            "title": "Virtual Training for Real World Jobs",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-144"
+        },
+        {
+          "year": 2025,
+          "statement": "Virtual reality (VR) and AI-driven digital humans are reshaping corporate training, allowing employees to develop skills in immersive, risk-free environments.",
+          "verdict": null,
+          "about": {
+            "title": "Virtual Training for Real World Jobs",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-165"
+        }
       ]
     },
     "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631": {
@@ -6074,188 +6540,193 @@
         }
       ]
     },
-    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {},
-    "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
+    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
       "level": 8,
-      "explainer": "floating-homes-for-climate-adaptation",
+      "explainer": "mobility-as-a-service-superapps",
       "explainer_text": {
-        "headline": "A buoyant base lets the home ride up on a flood that would fill a fixed house.",
-        "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
-        "Floating homes represent an emerging strategy for urban adaptation to climate change, specifically addressing rising sea levels and increased flood risks. These structures are anchored but designed to float, allowing them to rise and fall with fluctuating water levels. This design inherently enhances urban resilience and offers a novel model for sustainable living, potentially enabling multifunctional use of waterfront spaces.",
-        "The Netherlands is a pioneer in this field, with projects like Amsterdam's Schoonschip demonstrating the viability of floating communities. These homes are typically constructed using conventional materials like timber and steel, and often integrate energy-efficient technologies such as solar panels and heat pumps. Firms like Waterstudio are actively designing various floating structures, including homes, offices, and schools.",
-        "Despite progress, challenges remain, particularly concerning the integration of infrastructure and the long-term effects of severe weather events. Nevertheless, floating homes align with broader climate adaptation goals and are attracting global interest, suggesting a potential future for urban development in flood-prone regions."
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1994-09-20",
-          "event": "US patent 5,347,949 'Landlocked floating house' (filed 1993-11-08) describes a factory-built house on piers with a foam float underneath, so it floats in floodwater and is held by telescoping piers.",
+          "reached_on": "1996",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
           "confidence": "low",
           "source": {
-            "url": "https://patents.google.com/patent/US5347949",
-            "title": "US5347949A - Landlocked floating house"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1998",
-          "event": "Dura Vermeer, Factor Architecten and Boiten began designing floating and amphibious flood-adaptive houses for Maasbommel on the Maas.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2004-05-07",
-          "event": "Dura Vermeer's Maasbommel houses were built as full units: wood on a hollow concrete base, tied to mooring posts with sliding rings and flexible utility pipes, so they rise with floodwater. The first residents were about to move in.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.nbcnews.com/id/wbna4852739",
-            "title": "These homes are built for climate change (AP, 2004-05-07)"
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
           }
         },
         {
           "level": 7,
-          "reached_on": "2005",
-          "event": "Maasbommel: 14 floating and 32 amphibious houses completed and occupied beside the Maas as a Dutch government flood-adaptation experiment.",
-          "confidence": "medium",
+          "reached_on": "2015-05",
+          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
+          "confidence": "low",
           "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
+            "url": "https://smartcity.wien.gv.at/en/smile-2",
+            "title": "SMILE"
           }
         },
         {
           "level": 8,
-          "reached_on": "2005",
-          "event": "Maasbommel houses were sold to buyers at about 320,000 euros each with a 15-year guarantee on floating ability.",
-          "confidence": "low",
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
+          "confidence": "medium",
           "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
         }
       ]
     },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
+    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
+      "level": 6,
+      "explainer": "generative-mine-design-software",
       "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
+        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
       },
       "description": [
-        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
-        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
-        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
+        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
+        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
+        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
       ],
       "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ]
-    },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
-        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
-        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
         {
           "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
+          "reached_on": "1993-04",
+          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
+          "confidence": "low",
           "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
+            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
+            "title": "Open-pit design and scheduling by use of genetic algorithms"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
+      "level": 5,
+      "explainer": "autonomous-infrastructure-maintenance",
+      "explainer_text": {
+        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
+        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
+      },
+      "description": [
+        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
+        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1991",
+          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
+          "confidence": "high",
+          "source": {
+            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
+            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
           }
         },
         {
           "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
+          "reached_on": "1992-01",
+          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
+            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
+            "title": "Safer, Faster Road Repair"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
+          "level": 5,
+          "reached_on": "2024-03-06",
+          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
+            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
+            "title": "UK council deploys world's first pothole fixing robot"
           }
         }
       ]
@@ -6295,114 +6766,67 @@
         }
       ]
     },
-    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
-      "level": 8,
-      "explainer": "digital-twin-cities-regions",
+    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
+      "level": 9,
+      "explainer": "autonomous-haulage-systems",
       "explainer_text": {
-        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
-        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
+        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
       },
       "description": [
-        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
-        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
-        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
+        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
+        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1991",
-          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "level": 2,
+          "reached_on": "1976-10-18",
+          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_twin",
-            "title": "Digital twin"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2013-12",
-          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
-            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+            "url": "https://patents.google.com/patent/JPS628802B2/en",
+            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
           }
         },
         {
           "level": 6,
-          "reached_on": "2017-03",
-          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "reached_on": "1992-08",
+          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
-            "title": "5 things to know about Virtual Singapore"
+            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
+            "title": "Development of offroad unmanned dump truck navigation system"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
+            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
           }
         },
         {
           "level": 8,
-          "reached_on": "2021-01",
-          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
-          "confidence": "low",
+          "reached_on": "2008-01",
+          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
+          "confidence": "medium",
           "source": {
-            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
-            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
+            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
+            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         },
         {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
-    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
-      "level": 6,
-      "explainer": "generative-mine-design-software",
-      "explainer_text": {
-        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
-        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
-      },
-      "description": [
-        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
-        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
-        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1993-04",
-          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
-          "confidence": "low",
+          "level": 9,
+          "reached_on": "2022-09",
+          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
+          "confidence": "medium",
           "source": {
-            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
-            "title": "Open-pit design and scheduling by use of genetic algorithms"
+            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
+            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
           }
         }
       ]
@@ -6513,160 +6937,6 @@
           "source": {
             "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
             "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
-      "level": 5,
-      "explainer": "autonomous-infrastructure-maintenance",
-      "explainer_text": {
-        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
-        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
-      },
-      "description": [
-        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
-        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1991",
-          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
-            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-01",
-          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
-            "title": "Safer, Faster Road Repair"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2024-03-06",
-          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
-            "title": "UK council deploys world's first pothole fixing robot"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
-      "level": 9,
-      "explainer": "autonomous-haulage-systems",
-      "explainer_text": {
-        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
-        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
-      },
-      "description": [
-        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
-        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
-        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1976-10-18",
-          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/JPS628802B2/en",
-            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992-08",
-          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
-            "title": "Development of offroad unmanned dump truck navigation system"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
-            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-01",
-          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
-            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2022-09",
-          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
-            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
           }
         }
       ]
