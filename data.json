@@ -7302,85 +7302,6 @@
         }
       ]
     },
-    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
-      "level": 7,
-      "explainer": "autonomous-fleet-orchestration-software",
-      "explainer_text": {
-        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
-        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
-      },
-      "description": [
-        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
-        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
-        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-05-15",
-          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6799100",
-            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
-            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
-      "level": 5,
-      "explainer": "autonomous-infrastructure-maintenance",
-      "explainer_text": {
-        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
-        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
-      },
-      "description": [
-        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
-        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1991",
-          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
-            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-01",
-          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
-            "title": "Safer, Faster Road Repair"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2024-03-06",
-          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
-            "title": "UK council deploys world's first pothole fixing robot"
-          }
-        }
-      ]
-    },
     "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
       "level": 9,
       "explainer": "autonomous-haulage-systems",
@@ -7480,6 +7401,85 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-003"
+        }
+      ]
+    },
+    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
+      "level": 7,
+      "explainer": "autonomous-fleet-orchestration-software",
+      "explainer_text": {
+        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
+        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
+      },
+      "description": [
+        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
+        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
+        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-05-15",
+          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6799100",
+            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
+            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
+      "level": 5,
+      "explainer": "autonomous-infrastructure-maintenance",
+      "explainer_text": {
+        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
+        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
+      },
+      "description": [
+        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
+        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1991",
+          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
+          "confidence": "high",
+          "source": {
+            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
+            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1992-01",
+          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
+            "title": "Safer, Faster Road Repair"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2024-03-06",
+          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
+            "title": "UK council deploys world's first pothole fixing robot"
+          }
         }
       ]
     }
