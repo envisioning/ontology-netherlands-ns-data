@@ -7302,67 +7302,46 @@
         }
       ]
     },
-    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
-      "level": 9,
-      "explainer": "autonomous-haulage-systems",
+    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
+      "level": 5,
+      "explainer": "autonomous-infrastructure-maintenance",
       "explainer_text": {
-        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
-        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
+        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
+        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
       },
       "description": [
-        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
-        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
-        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
+        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
+        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1976-10-18",
-          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
-          "confidence": "medium",
+          "reached_on": "1991",
+          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
+          "confidence": "high",
           "source": {
-            "url": "https://patents.google.com/patent/JPS628802B2/en",
-            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
+            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
+            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
           }
         },
         {
-          "level": 6,
-          "reached_on": "1992-08",
-          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
+          "level": 4,
+          "reached_on": "1992-01",
+          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
-            "title": "Development of offroad unmanned dump truck navigation system"
+            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
+            "title": "Safer, Faster Road Repair"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
-          "confidence": "medium",
+          "level": 5,
+          "reached_on": "2024-03-06",
+          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
+          "confidence": "high",
           "source": {
-            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
-            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-01",
-          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
-            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2022-09",
-          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
-            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
+            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
+            "title": "UK council deploys world's first pothole fixing robot"
           }
         }
       ]
@@ -7439,46 +7418,67 @@
         }
       ]
     },
-    "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8": {
-      "level": 5,
-      "explainer": "autonomous-infrastructure-maintenance",
+    "tech:autonomous-haulage-systems-f7ba856c-365a-44fd-ad96-08dcac37bc59": {
+      "level": 9,
+      "explainer": "autonomous-haulage-systems",
       "explainer_text": {
-        "headline": "A robot crawler inside a water pipe can find and repair a crack while it is still small.",
-        "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
+        "headline": "Central fleet software guides the haul trucks, so no operator rides on board.",
+        "caption": "Routing, loading and dumping are coordinated across the fleet, and operators are no longer on the vehicles."
       },
       "description": [
-        "Urban infrastructure deterioration requires constant attention and significant financial resources. Traditional maintenance relies on scheduled inspections and reactive repairs, leading to inefficient resource allocation and unexpected failures. Autonomous infrastructure maintenance deploys robotic systems with advanced sensors and repair tools to continuously monitor and maintain public assets, identifying weaknesses before they escalate. This includes ground robots for road repair, drones for bridge inspection, and underground crawlers for utility lines.",
-        "The shift to continuous maintenance transforms infrastructure management. By detecting issues early, repairs are simpler and less expensive, reducing lifecycle costs and public disruptions. These systems generate data for informed planning and resource allocation. Early deployments of robotic pothole repair and drone-based bridge inspections are demonstrating practical value. Water utilities are exploring autonomous pipe inspection and repair to reduce water loss and preserve road surfaces. As technologies mature, integrated maintenance ecosystems will emerge, aligning with smart city initiatives for more resilient urban environments."
+        "Autonomous haulage replaces human-operated heavy mining machinery with self-navigating vehicles. Autonomous trucks and loaders move materials through mine sites without onboard human operators, relying on high-bandwidth wireless networks and central fleet management. Fleet management software optimizes routing, monitors vehicle health, and coordinates loading and dumping across dozens of machines.",
+        "This technology addresses key mining pressures: operator safety, labor shortages in remote locations, and the need to maximize equipment utilization. As of late 2026, major mining operations have transitioned from pilot programs to full-scale autonomous fleets, with some sites managing hundreds of driverless trucks across multiple pits. Productivity gains of 15-25% are commonly reported, with vendor claims reaching up to 30% compared to conventional operations. The technology has found particular traction in iron ore and coal open-pit mines and has recently extended to quarries.",
+        "Despite widespread adoption, limitations persist. The industry continues to refine mixed-fleet operations, underground deployment without GPS, and performance in variable weather conditions and evolving pit geometries."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1991",
-          "event": "UC Davis report sets out operational requirements and a system design for automated pavement crack sealing machines, with two proposed machines.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itspubs.ucdavis.edu/publication_detail.php?id=958",
-            "title": "Design Considerations for Automated Pavement Crack Sealing Machinery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-01",
-          "event": "UC Davis and Caltrans previewed a prototype crack-sealing machine that automatically sees and evaluates pavement cracks and directs a robotic arm to prepare and seal them. The release reports no road test.",
+          "reached_on": "1976-10-18",
+          "event": "Komatsu filed a Japanese patent for a system to operate an unmanned dump truck. The truck drives itself loaded to a dump site and returns to the loading site, with speed set at points along the course.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.ucdavis.edu/news/safer-faster-road-repair-0",
-            "title": "Safer, Faster Road Repair"
+            "url": "https://patents.google.com/patent/JPS628802B2/en",
+            "title": "JPS628802B2 (related application JPS5349776A, System for operating unmanned dump truck)"
           }
         },
         {
-          "level": 5,
-          "reached_on": "2024-03-06",
-          "event": "The ARRES Prevent robot (Robotiz3d with the University of Liverpool) completed its first out-of-lab field test on UK roads in Potters Bar. It used imaging and AI to detect and seal cracks and potholes.",
-          "confidence": "high",
+          "level": 6,
+          "reached_on": "1992-08",
+          "event": "Nittetsu Mining reported an unmanned dump truck navigation system on a CAT 777B (85 t) at the Torigatayama limestone quarry. It has manual, wireless and unmanned modes, fleet control and collision prevention, and reached 541 t/h per truck.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
-            "title": "UK council deploys world's first pothole fixing robot"
+            "url": "https://www.osti.gov/etdeweb/biblio/6843282",
+            "title": "Development of offroad unmanned dump truck navigation system"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Komatsu began an autonomous haulage system trial at Codelco's Radomiro Tomic copper mine in Chile, with a fleet of driverless 930E trucks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://im-mining.com/2018/01/29/komatsu-outlines-past-future-autonomous-haulage-system/",
+            "title": "Komatsu outlines past and future of its Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-01",
+          "event": "Komatsu delivered 11 driverless trucks to Codelco's Gabriela Mistral mine, the first commercial AHS deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
+            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2022-09",
+          "event": "Caterpillar reported more than 550 trucks hauling under Command. Komatsu reported more than 400 autonomous trucks at 13 sites in Sept 2021. Both are company reports.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cat.com/en_AU/news/machine-press-releases/milestone-caterpillar-surpasses-5-billion-tonnes-of-material-autonomously-hauled.html",
+            "title": "Milestone: Caterpillar surpasses 5 billion tonnes of material autonomously hauled"
           }
         }
       ]
