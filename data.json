@@ -432,7 +432,38 @@
       "Will Parliament fund the rest of 2027 before NS's 4.7% fare increase hits on 1 June 2027, and how can off-peak passes sustain fragile profitability?": "Vindt de Tweede Kamer dekking voor de rest van 2027 voordat NS's tariefstijging van 4,7% op 1 juni 2027 ingaat, en hoe kunnen dalurenpassen de kwetsbare winstgevendheid ondersteunen?",
       "How does NS defend domestic and international share as ACM clears GoVolta and Arriva and the European Commission scrutinises the 2025–2033 concession?": "Hoe verdedigt NS zijn binnenlandse en internationale aandeel nu de ACM GoVolta en Arriva goedkeurt en de Europese Commissie de concessie 2025–2033 onder de loep neemt?",
       "How will NS manage six months of HSL-Zuid viaduct closures through 2029 while executing the €1.9 billion ERTMS transition and Randstad frequency growth?": "Hoe vangt NS zes maanden HSL-Zuid-sluitingen tot en met 2029 op terwijl het de ERTMS-transitie van €1,9 miljard en hogere Randstad-frequenties uitvoert?",
-      "How resilient are NS's fleet and daily operations against summer heatwaves, nationwide union strikes, cleaning stoppages and physical track sabotage?": "Hoe weerbaar zijn de vloot en dagelijkse operatie van NS tegen zomerhittegolven, landelijke vakbondsstakingen, schoonmaakacties en fysieke spoorsabotage?"
+      "How resilient are NS's fleet and daily operations against summer heatwaves, nationwide union strikes, cleaning stoppages and physical track sabotage?": "Hoe weerbaar zijn de vloot en dagelijkse operatie van NS tegen zomerhittegolven, landelijke vakbondsstakingen, schoonmaakacties en fysieke spoorsabotage?",
+      "Passenger-kilometres (HRN)": "Reizigerskilometers (HRN)",
+      "NS passenger volume per year": "NS-reizigersvolume per jaar",
+      "Passenger punctuality (5-min margin)": "Reizigerspunctualiteit (5-minutennorm)",
+      "NS rail punctuality per year": "NS-reizigerspunctualiteit per jaar",
+      "NS has limited direct leverage because track maintenance budgets, traffic-control staffing and major hub escalators sit with ProRail, leaving NS exposed to concession punctuality penalties despite operational workarounds and line-code clarity.": "NS heeft beperkte directe invloed omdat spooronderhoudsbudgetten, verkeersleidingsbezetting en grote stationsroltrappen bij ProRail liggen, waardoor NS kwetsbaar blijft voor punctualiteitsboetes uit de concessie ondanks operationele noodgrepen en duidelijkere lijnnummers.",
+      "Cabinet reverses ProRail maintenance cuts and funds full Randstad traffic-control staffing in the 2027 spring budget": "Het kabinet draait de bezuinigingen op spooronderhoud bij ProRail terug en financiert volledige bezetting van de Randstad-verkeersleiding in de Voorjaarsnota 2027",
+      "Ministry of Infrastructure revises 2025–2033 concession punctuality KPIs to carve out ProRail-caused disruptions": "Het ministerie van IenW herziet de punctualiteitsnormen in de concessie 2025–2033 zodat door ProRail veroorzaakte verstoringen buiten beschouwing blijven",
+      "Full-year 2027 fare compensation remains unresolved after Parliament pushed the 4.7% hike to 1 June 2027, so NS's thin €11M underlying profit depends on either a spring budget top-up or high-volume off-peak passes like the 175,000-buyer Dal Vrij promotion.": "Compensatie voor heel 2027 blijft onzeker nadat de Kamer de tariefverhoging van 4,7% doorschoof naar 1 juni 2027, waardoor NS' smalle onderliggende winst van €11 miljoen afhangt van een voorjaarsbijdrage of volumesterke dalurenacties zoals de 175.000 verkochte Dal Vrij-passen.",
+      "Tweede Kamer approves multi-year public-transport fare-cap compensation covering June–December 2027 before May 2027": "De Tweede Kamer keurt vóór mei 2027 meerjarige compensatie voor het tariefplafond goed die juni tot en met december 2027 dekt",
+      "NS posts a full-year 2026 operating loss despite off-peak ridership gains, forcing service-frequency cuts": "NS rapporteert een operationeel verlies over heel 2026 ondanks groei in de daluren, wat leidt tot frequentieverlagingen",
+      "NS's domestic and cross-border exclusivity is eroding simultaneously: ACM cleared GoVolta for domestic passengers and Arriva for 2028 Paris trains, EU antitrust pressure forced an open used-train portal, and a three-month ICE Berlin suspension hands direct-route visibility to GoVolta.": "De binnenlandse en grensoverschrijdende exclusiviteit van NS brokkelt tegelijk af: de ACM gaf GoVolta toestemming voor binnenlandse reizigers en Arriva voor Parijs-treinen vanaf 2028, EU-mededingingsdruk dwong een open verkoopportal voor tweedehands treinen af, en drie maanden uitval van de directe ICE Berlijn geeft GoVolta zichtbaarheid.",
+      "European Commission closes the 2025–2033 concession infringement inquiry without requiring further domestic open-access slots": "De Europese Commissie sluit het inbreukonderzoek naar de concessie 2025–2033 zonder extra binnenlandse open-access-tijdslots te eisen",
+      "GoVolta or Arriva cancels or scales back 2027–2028 cross-border launches due to rolling-stock or pathing bottlenecks": "GoVolta of Arriva schrapt of beperkt de geplande internationale lanceringen voor 2027–2028 door tekorten aan materieel of treinpaden",
+      "Cabinet earmarked €1.9B for ERTMS and priority maintenance, but dropping the HSL viaduct warranty claim and doubling closures to six months—including 112 days in 2028—locks HSL-Zuid below 300 km/h past 2031 and forces NS to rely on timetable redesign rather than new track.": "Het kabinet reserveerde €1,9 miljard voor ERTMS en prioritair onderhoud, maar het loslaten van de garantieclaim op de HSL-viaducten en het verdubbelen van de afsluitingen tot zes maanden—waaronder 112 dagen in 2028—houdt de HSL-Zuid tot na 2031 onder 300 km/u en dwingt NS tot dienstregelingoptimalisatie in plaats van nieuw spoor.",
+      "ProRail cuts total HSL-Zuid viaduct closure duration below 90 days via modular repair engineering": "ProRail verkort de totale afsluitingsduur van de HSL-Zuid-viaducten tot onder de 90 dagen via modulaire hersteltechniek",
+      "ERTMS national rollout slips past 2030, delaying Randstad 7.5-minute frequency expansion": "De landelijke uitrol van ERTMS loopt uit tot na 2030, waardoor de 7,5-minutenfrequentie in de Randstad vertraging oploopt",
+      "Operational margins are thin: heatwave defects outpaced depot repairs, a cleaners' strike removed ten trains from service, nationwide union strikes halted networks, and coordinated sabotage hit over 30 security locations in a single year.": "De operationele marges zijn smal: hittegolfdefecten overstegen de herstelcapaciteit van werkplaatsen, een schoonmakersstaking haalde tien treinen uit de dienstregeling, landelijke vakbondsstakingen legden het net stil en gecoördineerde sabotage trof in één jaar ruim 30 beveiligingslocaties.",
+      "NS completes HVAC fleet retrofits and multi-year depot and cleaning labour agreements before summer 2027": "NS rondt klimaatbeheersing-upgrades van de vloot en meerjarige werkplaats- en schoonmaakcao's vóór de zomer van 2027 af",
+      "ProRail deploys automated track-security monitoring that reduces sabotage outage recovery below four hours": "ProRail zet geautomatiseerde spoorbeveiligingsmonitoring in waardoor de hersteltijd na sabotage onder de vier uur daalt",
+      "Previously assumed incumbent ICE services held an uncontested reliability edge on Amsterdam–Berlin; a three-month suspension while GoVolta keeps running turns German track works into an active customer-acquisition window for open-access rivals.": "Eerder werd aangenomen dat de gevestigde ICE-dienst een onaantastbare betrouwbaarheidsvoorsprong had op Amsterdam–Berlijn; drie maanden uitval terwijl GoVolta doorrijdt maakt Duitse spoorwerkzaamheden tot een direct wervingsmoment voor open-access-concurrenten.",
+      "Previously assumed national rail funding insulated core track renewals; unresolved ProRail cuts now make third-party infrastructure shortfalls a structural threat to NS's concession punctuality targets.": "Eerder werd verondersteld dat landelijke spoorfinanciering het kernonderhoud afschermde; onopgeloste bezuinigingen bij ProRail maken tekorten bij derden nu tot een structurele bedreiging voor de punctualiteitsdoelen van NS.",
+      "Previously treated Randstad peak cancellations as mainly rolling-stock or weather events; recurring ProRail traffic-control shortages show external dispatch staffing can abruptly cap NS peak capacity.": "Eerder werden uitvallen in de Randstad-spits vooral gezien als materieel- of weerkwesties; terugkerende tekorten bij de ProRail-verkeersleiding tonen aan dat externe bezetting de spitscapaciteit van NS abrupt kan beperken.",
+      "Previously expected full 300 km/h HSL-Zuid operations to be restored within the mid-concession window; dropping the contractor warranty claim pushes full high-speed performance beyond 2031.": "Eerder werd verwacht dat volledige 300 km/u-exploitatie op de HSL-Zuid halverwege de concessie zou terugkeren; het loslaten van de garantieclaim schuift volwaardige hogesnelheidsprestaties door naar na 2031.",
+      "Previously viewed station vertical transport as routine maintenance; 35 simultaneous hub escalator shutdowns through winter peak turn accessibility failures into an immediate reputational and concession-quality risk.": "Eerder werd stations-roltraponderhoud als routine gezien; 35 gelijktijdige uitvallen op grote knooppunten in de winterpiek maken toegankelijkheidsproblemen tot een direct reputatie- en concessierisico.",
+      "Previously relied on destination-based naming across domestic trains; adopting numerical IC, ICD and S line codes shifts NS toward metro-style wayfinding that simplifies disruption recovery.": "Eerder vertrouwde NS op eindbestemmingsnamen voor binnenlandse treinen; invoering van genummerde IC-, ICD- en S-lijncodes brengt metro-achtige bewegwijzering die bijsturing bij verstoringen vereenvoudigt.",
+      "Previously assumed major timetable upgrades could roll out with minimal corridor closures; the ten-day Hanzelijn shutdown highlights the rising short-term disruption cost required to unlock new Intercity Direct links.": "Eerder werd gedacht dat grote dienstregelingsstappen met minimale afsluitingen konden worden doorgevoerd; de tiendaagse Hanzelijn-afsluiting onderstreept de hogere kortetermijnhinder voor nieuwe Intercity Direct-verbindingen.",
+      "Previously treated subcontracted depot cleaning as peripheral to fleet availability; withdrawing ten soiled trains proves third-party labour disputes can directly cut active trainset supply.": "Eerder gold uitbestede treinschoonmaak als bijzaak voor de vlootbeschikbaarheid; het uit dienst halen van tien vervuilde treinen bewijst dat arbeidsconflicten bij onderaannemers de inzetbare vloot direct verkleinen.",
+      "Previously assumed European rail incumbents would keep booking portals closed to open-access challengers; DB's FlixTrain ticketing deal establishes a precedent that raises pressure on NS International to integrate rivals.": "Eerder werd aangenomen dat gevestigde Europese spoorbedrijven hun boekingsportalen gesloten hielden voor uitdagers; de ticketdeal van DB met FlixTrain schept een precedent dat de druk op NS International opvoert.",
+      "Previously assumed the 2027 tariff indexation would take effect on 1 January to anchor NS's budget; postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.": "Eerder werd uitgegaan van tariefindexatie per 1 januari 2027 als basis voor de NS-begroting; uitstel van de stijging van 4,7% naar juni maakt zeven maanden omzet afhankelijk van politiek overleg.",
+      "Previously assumed retired NS rolling stock remained out of reach for domestic challengers; launching an open second-hand sales portal settles the EU probe while directly lowering fleet barriers for 2027 open-access entrants.": "Eerder bleef afgestoten NS-materieel buiten bereik van binnenlandse uitdagers; de open tweedehands verkoopportal sluit het EU-onderzoek maar verlaagt direct de instapdrempel voor open-access-aanbieders vanaf 2027.",
+      "Previously faced acute uncertainty over whether national budgets would fund the ERTMS transition; earmarking nearly €1.9 billion secures the core signalling upgrade while signalling that capacity growth must come from existing tracks.": "Eerder bestond grote onzekerheid of de rijksbegroting de ERTMS-transitie zou dekken; het reserveren van bijna €1,9 miljard borgt de kernbeveiliging, maar maakt duidelijk dat capaciteitsgroei op bestaand spoor moet plaatsvinden."
     }
   },
   "company_map": {
@@ -2096,6 +2127,19 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "NS has limited direct leverage because track maintenance budgets, traffic-control staffing and major hub escalators sit with ProRail, leaving NS exposed to concession punctuality penalties despite operational workarounds and line-code clarity.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261224-prorail-maintenance-cuts",
+        "sig-20261224-prorail-traffic-control",
+        "sig-20261221-station-escalators-stopped",
+        "sig-20260707-rotterdam-cable-fire"
+      ],
+      "flip_conditions": [
+        "Cabinet reverses ProRail maintenance cuts and funds full Randstad traffic-control staffing in the 2027 spring budget",
+        "Ministry of Infrastructure revises 2025–2033 concession punctuality KPIs to carve out ProRail-caused disruptions"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2108,6 +2152,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Full-year 2027 fare compensation remains unresolved after Parliament pushed the 4.7% hike to 1 June 2027, so NS's thin €11M underlying profit depends on either a spring budget top-up or high-volume off-peak passes like the 175,000-buyer Dal Vrij promotion.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261125-ticket-hike-postponed",
+        "sig-20260305-ns-2025-results",
+        "sig-20260630-summer-pass-175k"
+      ],
+      "flip_conditions": [
+        "Tweede Kamer approves multi-year public-transport fare-cap compensation covering June–December 2027 before May 2027",
+        "NS posts a full-year 2026 operating loss despite off-peak ridership gains, forcing service-frequency cuts"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2120,6 +2176,19 @@
       ],
       "min_verified_signals": 4,
       "max_signal_age_days": 365,
+      "current_answer": "NS's domestic and cross-border exclusivity is eroding simultaneously: ACM cleared GoVolta for domestic passengers and Arriva for 2028 Paris trains, EU antitrust pressure forced an open used-train portal, and a three-month ICE Berlin suspension hands direct-route visibility to GoVolta.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261224-ice-berlin-cancelled",
+        "sig-20260917-acm-govolta-domestic",
+        "sig-20260911-acm-arriva-paris",
+        "sig-20261112-ns-used-trains-eu"
+      ],
+      "flip_conditions": [
+        "European Commission closes the 2025–2033 concession infringement inquiry without requiring further domestic open-access slots",
+        "GoVolta or Arriva cancels or scales back 2027–2028 cross-border launches due to rolling-stock or pathing bottlenecks"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2132,6 +2201,19 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "Cabinet earmarked €1.9B for ERTMS and priority maintenance, but dropping the HSL viaduct warranty claim and doubling closures to six months—including 112 days in 2028—locks HSL-Zuid below 300 km/h past 2031 and forces NS to rely on timetable redesign rather than new track.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261222-hsl-no-claim",
+        "sig-20261016-cabinet-ertms-hsl-funds",
+        "sig-20260827-hsl-half-year-closure",
+        "sig-20261208-hanzelijn-icd-timetable"
+      ],
+      "flip_conditions": [
+        "ProRail cuts total HSL-Zuid viaduct closure duration below 90 days via modular repair engineering",
+        "ERTMS national rollout slips past 2030, delaying Randstad 7.5-minute frequency expansion"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2144,30 +2226,76 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "Operational margins are thin: heatwave defects outpaced depot repairs, a cleaners' strike removed ten trains from service, nationwide union strikes halted networks, and coordinated sabotage hit over 30 security locations in a single year.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261202-cleaners-strike-trains",
+        "sig-20260915-rail-sabotage",
+        "sig-20260731-ov-strike-sep9",
+        "sig-20260626-heatwave-defects"
+      ],
+      "flip_conditions": [
+        "NS completes HVAC fleet retrofits and multi-year depot and cleaning labour agreements before summer 2027",
+        "ProRail deploys automated track-security monitoring that reduces sabotage outage recovery below four hours"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "planned_fare_increase_pct",
-      "label": "Planned 2027 average fare increase",
-      "value": 4.7,
+      "metric": "adjusted_ebitda",
+      "label": "Adjusted EBITDA",
+      "value": 234,
       "status": "actual",
-      "unit": "%",
-      "node_id": "pro-tariff-index",
-      "as_of": "2026-11-25",
-      "source": "https://www.treinreiziger.nl/prijs-treinkaartjes-gaat-vanaf-1-juni-toch-47-procent-omhoog-stijging-uitgesteld/",
+      "unit": "million euro",
+      "node_id": "dept-ops",
+      "as_of": "2021-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "stopped_escalators_count",
-      "label": "Halted station escalators under inspection",
-      "value": 35,
+      "metric": "adjusted_ebitda",
+      "label": "Adjusted EBITDA",
+      "value": 294,
       "status": "actual",
-      "unit": "escalators",
-      "node_id": "res-stations",
-      "as_of": "2026-12-21",
-      "source": "https://www.treinreiziger.nl/stopgezette-roltrappen-voorlopig-nog-buiten-gebruik/",
+      "unit": "million euro",
+      "node_id": "dept-ops",
+      "as_of": "2022-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "visibility": "public"
+    },
+    {
+      "metric": "adjusted_ebitda",
+      "label": "Adjusted EBITDA",
+      "value": 127,
+      "status": "actual",
+      "unit": "million euro",
+      "node_id": "dept-ops",
+      "as_of": "2023-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "visibility": "public"
+    },
+    {
+      "metric": "adjusted_ebitda",
+      "label": "Adjusted EBITDA",
+      "value": 246,
+      "status": "actual",
+      "unit": "million euro",
+      "node_id": "dept-ops",
+      "as_of": "2024-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "visibility": "public"
+    },
+    {
+      "metric": "adjusted_ebitda",
+      "label": "Adjusted EBITDA",
+      "value": 342,
+      "status": "actual",
+      "unit": "million euro",
+      "node_id": "dept-ops",
+      "as_of": "2025-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
@@ -2182,56 +2310,56 @@
       "visibility": "public"
     },
     {
-      "metric": "underlying_operating_result",
-      "label": "Underlying operating result",
-      "value": -952,
+      "metric": "investments",
+      "label": "Investments",
+      "value": 536,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-pricing",
+      "node_id": "res-fleet",
       "as_of": "2021-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "underlying_operating_result",
-      "label": "Underlying operating result",
-      "value": -421,
+      "metric": "investments",
+      "label": "Investments",
+      "value": 438,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-pricing",
+      "node_id": "res-fleet",
       "as_of": "2022-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "underlying_operating_result",
-      "label": "Underlying operating result",
-      "value": -187,
+      "metric": "investments",
+      "label": "Investments",
+      "value": 539,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-pricing",
+      "node_id": "res-fleet",
       "as_of": "2023-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "underlying_operating_result",
-      "label": "Underlying operating result",
-      "value": -141,
+      "metric": "investments",
+      "label": "Investments",
+      "value": 483,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-pricing",
+      "node_id": "res-fleet",
       "as_of": "2024-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "underlying_operating_result",
-      "label": "Underlying operating result",
-      "value": 11,
+      "metric": "investments",
+      "label": "Investments",
+      "value": 300,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-pricing",
+      "node_id": "res-fleet",
       "as_of": "2025-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
@@ -2292,6 +2420,17 @@
       "visibility": "public"
     },
     {
+      "metric": "planned_fare_increase_pct",
+      "label": "Planned 2027 average fare increase",
+      "value": 4.7,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "pro-tariff-index",
+      "as_of": "2026-11-25",
+      "source": "https://www.treinreiziger.nl/prijs-treinkaartjes-gaat-vanaf-1-juni-toch-47-procent-omhoog-stijging-uitgesteld/",
+      "visibility": "public"
+    },
+    {
       "metric": "revenue",
       "label": "Revenue",
       "value": 6486,
@@ -2347,114 +2486,311 @@
       "visibility": "public"
     },
     {
-      "metric": "adjusted_ebitda",
-      "label": "Adjusted EBITDA",
-      "value": 234,
+      "metric": "stopped_escalators_count",
+      "label": "Halted station escalators under inspection",
+      "value": 35,
+      "status": "actual",
+      "unit": "escalators",
+      "node_id": "res-stations",
+      "as_of": "2026-12-21",
+      "source": "https://www.treinreiziger.nl/stopgezette-roltrappen-voorlopig-nog-buiten-gebruik/",
+      "visibility": "public"
+    },
+    {
+      "metric": "underlying_operating_result",
+      "label": "Underlying operating result",
+      "value": -952,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-ops",
+      "node_id": "dept-pricing",
       "as_of": "2021-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "adjusted_ebitda",
-      "label": "Adjusted EBITDA",
-      "value": 294,
+      "metric": "underlying_operating_result",
+      "label": "Underlying operating result",
+      "value": -421,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-ops",
+      "node_id": "dept-pricing",
       "as_of": "2022-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "adjusted_ebitda",
-      "label": "Adjusted EBITDA",
-      "value": 127,
+      "metric": "underlying_operating_result",
+      "label": "Underlying operating result",
+      "value": -187,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-ops",
+      "node_id": "dept-pricing",
       "as_of": "2023-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "adjusted_ebitda",
-      "label": "Adjusted EBITDA",
-      "value": 246,
+      "metric": "underlying_operating_result",
+      "label": "Underlying operating result",
+      "value": -141,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-ops",
+      "node_id": "dept-pricing",
       "as_of": "2024-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "adjusted_ebitda",
-      "label": "Adjusted EBITDA",
-      "value": 342,
+      "metric": "underlying_operating_result",
+      "label": "Underlying operating result",
+      "value": 11,
       "status": "actual",
       "unit": "million euro",
-      "node_id": "dept-ops",
+      "node_id": "dept-pricing",
       "as_of": "2025-12-31",
       "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
       "visibility": "public"
     },
     {
-      "metric": "investments",
-      "label": "Investments",
-      "value": 536,
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 17.5,
       "status": "actual",
-      "unit": "million euro",
-      "node_id": "res-fleet",
+      "unit": "billion km",
+      "node_id": "off-hrn",
+      "as_of": "2015-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 18.5,
+      "status": "actual",
+      "unit": "billion km",
+      "node_id": "off-hrn",
+      "as_of": "2018-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 18.9,
+      "status": "actual",
+      "unit": "billion km",
+      "node_id": "off-hrn",
+      "as_of": "2019-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 8.3,
+      "status": "actual",
+      "unit": "billion km",
+      "node_id": "off-hrn",
+      "as_of": "2020-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 8.6,
+      "status": "actual",
+      "unit": "billion km",
+      "node_id": "off-hrn",
       "as_of": "2021-12-31",
-      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
       "visibility": "public"
     },
     {
-      "metric": "investments",
-      "label": "Investments",
-      "value": 438,
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 13.3,
       "status": "actual",
-      "unit": "million euro",
-      "node_id": "res-fleet",
+      "unit": "billion km",
+      "node_id": "off-hrn",
       "as_of": "2022-12-31",
-      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
       "visibility": "public"
     },
     {
-      "metric": "investments",
-      "label": "Investments",
-      "value": 539,
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 15.5,
       "status": "actual",
-      "unit": "million euro",
-      "node_id": "res-fleet",
+      "unit": "billion km",
+      "node_id": "off-hrn",
       "as_of": "2023-12-31",
-      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
       "visibility": "public"
     },
     {
-      "metric": "investments",
-      "label": "Investments",
-      "value": 483,
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 16.1,
       "status": "actual",
-      "unit": "million euro",
-      "node_id": "res-fleet",
+      "unit": "billion km",
+      "node_id": "off-hrn",
       "as_of": "2024-12-31",
-      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
       "visibility": "public"
     },
     {
-      "metric": "investments",
-      "label": "Investments",
-      "value": 300,
+      "metric": "passenger_kilometres",
+      "label": "Passenger-kilometres (HRN)",
+      "group": "NS passenger volume per year",
+      "value": 16.5,
       "status": "actual",
-      "unit": "million euro",
-      "node_id": "res-fleet",
+      "unit": "billion km",
+      "node_id": "off-hrn",
       "as_of": "2025-12-31",
-      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/finances",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview",
       "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 91,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2015-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 91.3,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2016-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 91.6,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2017-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 92.6,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2018-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 92.6,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2019-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 93.5,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2020-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 94.4,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2021-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 91.6,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2022-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 89.7,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2023-12-31",
+      "source": "https://www.clo.nl/indicatoren/nl2188-punctualiteit-van-de-trein",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 89.4,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2024-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/performance-agreements",
+      "visibility": "public"
+    },
+    {
+      "metric": "passenger_punctuality_5m_pct",
+      "label": "Passenger punctuality (5-min margin)",
+      "group": "NS rail punctuality per year",
+      "value": 90.7,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "dept-ops",
+      "as_of": "2025-12-31",
+      "source": "https://www.nsannualreport.nl/annual-report-2025/performance-what-we-have-achieved/performance-agreements",
+      "visibility": "public",
+      "note": "Comparable 5-minute margin; under the 2025–2033 concession 3-minute standard, 2025 punctuality was 85.5%."
     }
   ],
   "challenges": [
@@ -4394,7 +4730,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-25T21:11:03.409Z",
+  "built_at": "2026-12-26T13:21:29.619Z",
   "implications": [
     {
       "id": "imp-acm-arriva-paris-comp",
@@ -4510,6 +4846,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Nearly €1.9 billion earmarked for ERTMS and priority HSL funding removes immediate financing uncertainty for core national signalling and viaduct repairs.",
+      "belief_delta": "Previously faced acute uncertainty over whether national budgets would fund the ERTMS transition; earmarking nearly €1.9 billion secures the core signalling upgrade while signalling that capacity growth must come from existing tracks.",
       "changes": [
         {
           "node_id": "res-ertms",
@@ -4551,6 +4888,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Pulling roughly ten trains from service during the cleaners' strike shows how subcontracted depot labour disputes directly reduce fleet availability and passenger satisfaction.",
+      "belief_delta": "Previously treated subcontracted depot cleaning as peripheral to fleet availability; withdrawing ten soiled trains proves third-party labour disputes can directly cut active trainset supply.",
       "changes": [
         {
           "node_id": "dept-ops",
@@ -4572,6 +4910,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "DB selling rival FlixTrain tickets sets a European precedent for incumbent-challenger ticketing integration, increasing pressure on NS International to open or compete on multi-carrier booking.",
+      "belief_delta": "Previously assumed European rail incumbents would keep booking portals closed to open-access challengers; DB's FlixTrain ticketing deal establishes a precedent that raises pressure on NS International to integrate rivals.",
       "changes": [
         {
           "node_id": "ch-intl-booking",
@@ -4593,6 +4932,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Standardizing IC, ICD and S line numbers across all domestic trains simplifies passenger wayfinding and speeds communication during works and disruptions.",
+      "belief_delta": "Previously relied on destination-based naming across domestic trains; adopting numerical IC, ICD and S line codes shifts NS toward metro-style wayfinding that simplifies disruption recovery.",
       "changes": [
         {
           "node_id": "off-dienstregeling-2027",
@@ -4676,6 +5016,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Launching direct Intercity Direct links in the 2027 timetable expands north–south connectivity, though ten-day closures underline the trade-off between major works and service continuity.",
+      "belief_delta": "Previously assumed major timetable upgrades could roll out with minimal corridor closures; the ten-day Hanzelijn shutdown highlights the rising short-term disruption cost required to unlock new Intercity Direct links.",
       "changes": [
         {
           "node_id": "cap-timetable",
@@ -4759,6 +5100,7 @@
       ],
       "direction": "threat",
       "impact_summary": "With HSL-Zuid capped below 300 km/h past 2031, NS's Intercity Direct and high-speed fleet cannot realize full journey-time gains for most of the 2025–2033 concession.",
+      "belief_delta": "Previously expected full 300 km/h HSL-Zuid operations to be restored within the mid-concession window; dropping the contractor warranty claim pushes full high-speed performance beyond 2031.",
       "changes": [
         {
           "node_id": "off-hsl",
@@ -4780,6 +5122,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Losing direct Amsterdam–Berlin ICE trains for three months hands visibility and direct-route commuters to open-access rival GoVolta, which keeps running via Magdeburg.",
+      "belief_delta": "Previously assumed incumbent ICE services held an uncontested reliability edge on Amsterdam–Berlin; a three-month suspension while GoVolta keeps running turns German track works into an active customer-acquisition window for open-access rivals.",
       "changes": [
         {
           "node_id": "off-intl-rail",
@@ -4821,6 +5164,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Selling retired NS trainsets on an open portal closes an EU antitrust probe while lowering rolling-stock entry barriers for Dutch and European open-access challengers from 2027.",
+      "belief_delta": "Previously assumed retired NS rolling stock remained out of reach for domestic challengers; launching an open second-hand sales portal settles the EU probe while directly lowering fleet barriers for 2027 open-access entrants.",
       "changes": [
         {
           "node_id": "res-fleet",
@@ -4904,6 +5248,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Unresolved ProRail maintenance budget cuts raise the risk of deferred track renewals and more infrastructure failures—hitting NS's concession punctuality targets without NS controlling the track budget.",
+      "belief_delta": "Previously assumed national rail funding insulated core track renewals; unresolved ProRail cuts now make third-party infrastructure shortfalls a structural threat to NS's concession punctuality targets.",
       "changes": [
         {
           "node_id": "off-hrn",
@@ -4925,6 +5270,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Recurring ProRail traffic-control shortages show that operational staffing fragility outside NS can abruptly cut Randstad peak capacity.",
+      "belief_delta": "Previously treated Randstad peak cancellations as mainly rolling-stock or weather events; recurring ProRail traffic-control shortages show external dispatch staffing can abruptly cap NS peak capacity.",
       "changes": [
         {
           "node_id": "cap-disruption",
@@ -5009,6 +5355,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Prolonged escalator shutdowns across 35 units at flagship hubs strain station accessibility and passenger satisfaction during winter peak travel.",
+      "belief_delta": "Previously viewed station vertical transport as routine maintenance; 35 simultaneous hub escalator shutdowns through winter peak turn accessibility failures into an immediate reputational and concession-quality risk.",
       "changes": [
         {
           "node_id": "res-stations",
@@ -5070,6 +5417,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Delaying the 4.7% fare rise to 1 June 2027 protects short-term ridership, but leaves NS's 2027 revenue path dependent on parliamentary budget talks for the remaining seven months.",
+      "belief_delta": "Previously assumed the 2027 tariff indexation would take effect on 1 January to anchor NS's budget; postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.",
       "changes": [
         {
           "node_id": "pro-tariff-index",
@@ -5108,7 +5456,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-ns",
-    "checked_at": "2026-12-25T21:11:03.376Z",
+    "checked_at": "2026-12-26T13:21:29.505Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -5173,14 +5521,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "planned_fare_increase_pct",
-        "message": "Measure 'Planned 2027 average fare increase' (planned_fare_increase_pct) is stale (> 14 days since 2026-11-25)."
+        "entity_id": "adjusted_ebitda",
+        "message": "Measure 'Adjusted EBITDA' (adjusted_ebitda) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "underlying_operating_result",
-        "message": "Measure 'Underlying operating result' (underlying_operating_result) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "investments",
+        "message": "Measure 'Investments' (investments) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -5191,20 +5539,32 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
+        "entity_id": "planned_fare_increase_pct",
+        "message": "Measure 'Planned 2027 average fare increase' (planned_fare_increase_pct) is stale (> 14 days since 2026-11-25)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
         "entity_id": "revenue",
         "message": "Measure 'Revenue' (revenue) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "adjusted_ebitda",
-        "message": "Measure 'Adjusted EBITDA' (adjusted_ebitda) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "underlying_operating_result",
+        "message": "Measure 'Underlying operating result' (underlying_operating_result) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "investments",
-        "message": "Measure 'Investments' (investments) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "passenger_kilometres",
+        "message": "Measure 'Passenger-kilometres (HRN)' (passenger_kilometres) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "passenger_punctuality_5m_pct",
+        "message": "Measure 'Passenger punctuality (5-min margin)' (passenger_punctuality_5m_pct) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -5222,9 +5582,7 @@
         "caption": "Machine control, large numbers of sensors and mobile broadband can each be served according to their own needs."
       },
       "description": [
-        "Fifth-generation cellular network technology provides significantly higher peak data rates, reduced latency, and increased capacity compared to 4G. This is achieved through advanced radio interfaces, utilization of new spectrum bands including millimetre wave, and network architecture innovations like network slicing and edge computing. Major vendors supply the necessary radio and core equipment, with extensive global deployments already in place. Future releases, such as 5G-Advanced, are further enhancing capabilities for demanding applications.",
-        "The technology underpins use cases previously unachievable at scale, including ultra-reliable low-latency communication for industrial automation and autonomous systems, massive machine-type communication for the Internet of Things, and enhanced mobile broadband for densely populated areas. Private 5G networks are also being deployed by operators and enterprises in industrial settings like factories and ports, offering dedicated control over spectrum and latency. Applications span fixed wireless access, remote healthcare, and immersive augmented and virtual reality experiences.",
-        "Deployment progress and performance vary by region and the specific spectrum bands used. Infrastructure investment and spectrum availability remain key considerations. Security and supply chain considerations have also influenced vendor selections in certain markets. As 5G deployment continues and standards evolve, it is set to become the primary mobile infrastructure for both consumer and industrial connectivity."
+        "In energy and utilities, 5G RedCap and dedicated utility network slices link remote wind turbines, solar plants, feeder reclosers, and distributed batteries for rapid fault isolation and real-time grid telemetry. Utilities weigh private 5G capex against commercial carrier SLAs and backup battery autonomy during blackouts."
       ],
       "history": [
         {
@@ -5801,6 +6159,232 @@
         }
       ]
     },
+    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
+      "level": 8,
+      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+      "explainer_text": {
+        "headline": "The traffic signal holds its green for a bus that is still on the way.",
+        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+      },
+      "description": [
+        "AI transit signal priority and adaptive signal systems analyze real-time vehicle telemetry, computer-vision intersection counts, and transit schedules to extend or trigger green lights for buses, trams, and emergency fleets while minimizing broader corridor delay.",
+        "Deployed across major metropolitan transit agencies, these systems deliver rapid gains in transit punctuality and emission reductions at far lower cost than new road infrastructure, though upgrading fragmented legacy signal hardware remains a practical hurdle."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2008-10",
+          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its.berkeley.edu/node/2747",
+            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-07",
+          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
+            "title": "Calif. city launches new smart signal priority system for mass transit"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07",
+          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
+            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
+      "level": 9,
+      "explainer": "biometric-e-gates",
+      "explainer_text": {
+        "headline": "The gate stays locked until a live face matches the one on record.",
+        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
+      },
+      "description": [
+        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
+        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
+        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1963-01-30",
+          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1966",
+          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofinformation.com/detail.php?id=2126",
+            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1993-05",
+          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
+            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-06",
+          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
+            "title": "Iris scanning for air travellers"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-03",
+          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
+            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1997,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1997-002"
+        },
+        {
+          "year": 1998,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1998-003"
+        },
+        {
+          "year": 1999,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1999-006"
+        },
+        {
+          "year": 2000,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2000-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Personal digital assistants (PDAs) and cell phones are becoming our portal to the world, our transaction devices, our ID and maybe one day our passport.",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2001-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Consumers with PDAs and cell phones are likely to use biometrics in two to three years (Visionics, a face recognition company).",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2001-002"
+        },
+        {
+          "year": 2002,
+          "statement": "Biometrics: peak, plateau in 5-10 years",
+          "verdict": "partial",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2002-006"
+        }
+      ]
+    },
     "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
       "level": 7,
       "explainer": "climate-adaptive-infrastructure",
@@ -6135,6 +6719,108 @@
             "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
       ]
     },
     "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
@@ -6145,9 +6831,8 @@
         "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
       },
       "description": [
-        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
-        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
-        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
+        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
+        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
       ],
       "history": [
         {
@@ -6617,72 +7302,37 @@
         }
       ]
     },
-    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
-      "level": 6,
-      "explainer": "generative-mine-design-software",
+    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
+      "level": 7,
+      "explainer": "autonomous-fleet-orchestration-software",
       "explainer_text": {
-        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
-        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
+        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
+        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
       },
       "description": [
-        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
-        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
-        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
+        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
+        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
+        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "1993-04",
-          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
-          "confidence": "low",
+          "level": 2,
+          "reached_on": "2000-05-15",
+          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
+          "confidence": "medium",
           "source": {
-            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
-            "title": "Open-pit design and scheduling by use of genetic algorithms"
+            "url": "https://patents.google.com/patent/US6799100",
+            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
           }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
+        },
         {
           "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
+          "reached_on": "2021-09-15",
+          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
+          "confidence": "medium",
           "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
+            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
           }
         }
       ]
@@ -6727,41 +7377,6 @@
           "source": {
             "url": "https://www.engineersireland.ie/Engineers-Journal/News/uk-council-deploys-worlds-first-pothole-fixing-robot",
             "title": "UK council deploys world's first pothole fixing robot"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-fleet-orchestration-software-dc4c09dd-2d5e-4b0f-9c64-edc5134aee88": {
-      "level": 7,
-      "explainer": "autonomous-fleet-orchestration-software",
-      "explainer_text": {
-        "headline": "A central software layer sets right of way, so driverless and human-operated machines can share mine roads.",
-        "caption": "It reads live positions and operator inputs, holds an autonomous truck at a junction and releases it once the crewed vehicle has cleared."
-      },
-      "description": [
-        "This technology acts as a sophisticated coordination layer for managing mixed fleets of autonomous and human-operated heavy equipment in mining. It goes beyond traditional systems by actively planning and coordinating movement, task allocation, and maintenance. A central intelligence layer processes real-time data from GPS, sensors, schedules, and operator inputs to generate dynamic routes, optimize loading, manage traffic, and schedule maintenance, accounting for the variability introduced by human operators.",
-        "The system addresses the critical need for safe and efficient operation in hybrid environments, preventing conflicts between autonomous and manual equipment. By establishing digital traffic rules and priority systems, it enables higher autonomous utilization while ensuring safety. The software optimizes complex operational challenges like truck-shovel assignments, refueling, and responding to disruptions, leading to increased equipment utilization and reduced operational costs.",
-        "Currently, mining companies are implementing these systems in large-scale operations, managing fleets across multi-kilometer sites. Applications include coordinating blast schedules, managing congestion, and dynamically rebalancing fleets. Machine learning refines strategies based on historical data and operational conditions. As automation increases, this orchestration software is becoming the central nervous system for modern mining, with future integration planned for mine planning, predictive maintenance, and energy management."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-05-15",
-          "event": "Modular Mining Systems' patent (earliest priority date) describes a supervisory control system that divides a mine into permission zones. The system controls autonomous vehicle traffic from a central computer and regulates manned vehicles in the same way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6799100",
-            "title": "US6799100B2 - Permission system for controlling interaction between autonomous vehicles in mining operation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "The autonomous truck project at CHN Energy's Baorixile open-pit coal mine passes its industrial demonstration review. A unified dispatch system has the driverless trucks working in a mixed fleet with crewed auxiliary vehicles such as shovels and dozers. Waytous supplied the autonomy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://m.thepaper.cn/newsDetail_forward_14901552",
-            "title": "世界首个无人矿卡驶向极寒矿山：告别“人受罪”、“车罢工”"
           }
         }
       ]
@@ -6831,115 +7446,73 @@
         }
       ]
     },
-    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
-      "level": 8,
-      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+    "tech:generative-mine-design-software-4f277717-2f68-4a9c-b8cf-5190ea6f0bb5": {
+      "level": 6,
+      "explainer": "generative-mine-design-software",
       "explainer_text": {
-        "headline": "The traffic signal holds its green for a bus that is still on the way.",
-        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+        "headline": "Evolutionary algorithms generate and score millions of mine layouts against competing goals.",
+        "caption": "The search can reveal non-obvious trade-offs that traditional manual design misses."
       },
       "description": [
-        "AI Transit Signal Priority (TSP) and Adaptive Countdowns leverage cloud-connected traffic signal controllers to dynamically adjust signal timings. These systems analyze real-time data, including vehicle telemetry and predictive arrival algorithms, to extend green light phases for approaching buses, trams, and emergency vehicles. This prioritization is achieved without significantly disrupting cross-traffic flow.",
-        "Paired with connected-vehicle technology that broadcasts signal phase and timing (SPaT) countdowns, these systems offer substantial benefits. They can reduce transit travel times by 10–25% and enhance schedule reliability, providing these improvements at a lower cost compared to major infrastructure upgrades. The integration of AI and cloud computing allows for sophisticated, real-time traffic management.",
-        "Cities across North America and Europe are actively deploying these cloud-native TSP platforms, particularly along major municipal bus corridors. While the technology is mature and proven in operational settings, ongoing development focuses on expanding integration with broader smart city initiatives and optimizing algorithms for diverse urban traffic conditions."
+        "Generative mine design software addresses the complex challenge of optimizing mine layouts by using evolutionary algorithms and machine learning. These systems autonomously explore vast design spaces, generating and evaluating millions of design variations against multiple objectives like net present value, ore recovery, safety, and environmental impact. This approach allows for the identification of optimal trade-offs and often reveals non-intuitive solutions that leverage subtle geological features or unconventional extraction sequences, surpassing the limitations of traditional manual design processes.",
+        "The mining industry's need for efficiency is driven by the scarcity of high-grade deposits. Generative design software maximizes resource recovery while minimizing costs by rapidly assessing thousands of alternatives, accounting for variables such as commodity prices and equipment availability. This capability is crucial for complex orebody geometries and hybrid operations. The software also enables rapid scenario planning, helping to de-risk major capital investments by identifying designs viable across various economic and regulatory futures.",
+        "Early commercial deployments are emerging in large-scale operations, with integration into feasibility studies and life-of-mine planning. The technology is proving useful in brownfield expansions and for sustainability challenges, helping to design mines that minimize environmental impact and energy consumption. As the sector faces pressure to reduce its footprint while maintaining productivity, generative design software is becoming a critical capability for achieving these dual objectives."
       ],
       "history": [
-        {
-          "level": 5,
-          "reached_on": "2008-10",
-          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its.berkeley.edu/node/2747",
-            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-07",
-          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
-            "title": "Calif. city launches new smart signal priority system for mass transit"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07",
-          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
-            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
-          }
-        }
-      ]
-    },
-    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
-      "level": 9,
-      "explainer": "biometric-e-gates",
-      "explainer_text": {
-        "headline": "The gate stays locked until a live face matches the one on record.",
-        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
-      },
-      "description": [
-        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
-        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
-        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1963-01-30",
-          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
         {
           "level": 3,
-          "reached_on": "1966",
-          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
-          "confidence": "medium",
+          "reached_on": "1993-04",
+          "event": "Denby and Schofield present a self-learning genetic algorithm that gives a combined open-pit limit and extraction schedule maximising NPV. They published it in Trans. IMM Section A in 1994.",
+          "confidence": "low",
           "source": {
-            "url": "https://www.historyofinformation.com/detail.php?id=2126",
-            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
+            "url": "https://onemine.org/documents/open-pit-design-and-scheduling-by-use-of-genetic-algorithms",
+            "title": "Open-pit design and scheduling by use of genetic algorithms"
           }
-        },
+        }
+      ],
+      "forecasts": [
         {
-          "level": 7,
-          "reached_on": "1993-05",
-          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
-            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-06",
-          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
-            "title": "Iris scanning for air travellers"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-03",
-          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
-            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
-          }
+          "year": 2022,
+          "statement": "Generative Design AI: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative Design AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-003"
         }
       ]
     }
-  }
+  },
+  "compare_family": "Civic and national",
+  "compare_peers": [
+    {
+      "slug": "netherlands-postnl",
+      "name": "PostNL",
+      "country": "Netherlands",
+      "href": "/compare/netherlands-ns/netherlands-postnl",
+      "brief_href": "/compare/netherlands-ns/netherlands-postnl/brief"
+    },
+    {
+      "slug": "brazil-payments",
+      "name": "Brazil's Financial and Payment Infrastructure",
+      "country": "Brazil",
+      "href": "/compare/netherlands-ns/brazil-payments",
+      "brief_href": "/compare/netherlands-ns/brazil-payments/brief"
+    },
+    {
+      "slug": "brazil-culture",
+      "name": "Signals of Brazilian Culture",
+      "country": "Brazil",
+      "href": "/compare/netherlands-ns/brazil-culture",
+      "brief_href": "/compare/netherlands-ns/brazil-culture/brief"
+    },
+    {
+      "slug": "brazil-state",
+      "name": "Brazil's Federal Institutions",
+      "country": "Brazil",
+      "href": "/compare/netherlands-ns/brazil-state",
+      "brief_href": "/compare/netherlands-ns/brazil-state/brief"
+    }
+  ]
 }
