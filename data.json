@@ -359,7 +359,6 @@
       "NS passenger volume per year": "NS-reizigersvolume per jaar",
       "Passenger punctuality (5-min margin)": "Reizigerspunctualiteit (5-minutennorm)",
       "NS rail punctuality per year": "NS-reizigerspunctualiteit per jaar",
-      "Previously assumed the 2027 tariff indexation would take effect on 1 January to anchor NS's budget; postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.": "Eerder werd uitgegaan van tariefindexatie per 1 januari 2027 als basis voor de NS-begroting; uitstel van de stijging van 4,7% naar juni maakt zeven maanden omzet afhankelijk van politiek overleg.",
       "Sickness and holiday leave left ProRail short of traffic controllers in the Randstad, cancelling twelve morning trains. It was the second time in 2026 that a traffic-control shortage cancelled trains.": "Door ziekte en vakantieverlof kwam ProRail in de Randstad verkeersleiders tekort, waardoor twaalf ochtendtreinen uitvielen. Het was de tweede keer in 2026 dat een tekort bij de verkeersleiding tot uitval leidde.",
       "Ten-day Hanzelijn closure to overlap start of 2027 timetable and new Intercity Direct link": "Tiendaagse Hanzelijn-afsluiting valt samen met start dienstregeling 2027 en nieuwe Intercity Direct-verbinding",
       "The Hanzelijn will close for ten days from 11 December. The new direct Intercity Direct link from Rotterdam in the 2027 timetable will start with a diversion.": "De Hanzelijn gaat vanaf 11 december tien dagen dicht. De nieuwe directe Intercity Direct-verbinding vanaf Rotterdam in de dienstregeling 2027 begint met een omleiding.",
@@ -460,7 +459,8 @@
       "ProRail has to cut hundreds of millions of euros and finds little left to save, while a shortage of traffic controllers, 35 stopped escalators and an eight day Rotterdam cable fire hit daily reliability.": "ProRail moet honderden miljoenen euro's bezuinigen en ziet weinig meer te besparen, terwijl een tekort aan verkeersleiders, 35 stilgezette roltrappen en een kabelbrand in Rotterdam van acht dagen de dagelijkse betrouwbaarheid raakten.",
       "Repairs to the HSL-Zuid viaducts now mean about half a year of closures through 2029, with no claim on the builders, and full 300 km/h is not expected back until after 2031.": "Herstel van de viaducten van de HSL-Zuid betekent nu ongeveer een half jaar stremmingen tot en met 2029, zonder claim op de bouwers, en de volle 300 km/u is pas na 2031 terug te verwachten.",
       "Competition grew as ACM cleared GoVolta to carry passengers between Dutch stations and Arriva to run to Paris from 2028, while the European Commission pressed the Dutch State on international capacity and closed its inquiry into used train sales.": "De concurrentie groeide doordat ACM GoVolta toestemming gaf voor reizigers tussen Nederlandse stations en Arriva voor treinen naar Parijs vanaf 2028, terwijl de Europese Commissie de Nederlandse staat aansprak op internationale capaciteit en het onderzoek naar de verkoop van oude treinen sloot.",
-      "NS returned to a small underlying profit of €11 million in 2025. The government postponed its 4.7% fare rise to 1 June 2027, unions called a transport strike and a cleaners' strike took trains out of service.": "NS maakte in 2025 weer een kleine onderliggende winst van €11 miljoen. Het kabinet stelde de prijsverhoging van 4,7% uit tot 1 juni 2027, de vakbonden riepen een ov-staking uit en door een schoonmaakstaking vielen treinen uit."
+      "NS returned to a small underlying profit of €11 million in 2025. The government postponed its 4.7% fare rise to 1 June 2027, unions called a transport strike and a cleaners' strike took trains out of service.": "NS maakte in 2025 weer een kleine onderliggende winst van €11 miljoen. Het kabinet stelde de prijsverhoging van 4,7% uit tot 1 juni 2027, de vakbonden riepen een ov-staking uit en door een schoonmaakstaking vielen treinen uit.",
+      "Postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.": "Uitstel van de stijging van 4,7% naar juni maakt zeven maanden omzet afhankelijk van politiek overleg."
     }
   },
   "company_map": {
@@ -4635,7 +4635,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-30T23:08:22.369Z",
+  "built_at": "2026-12-31T09:55:21.086Z",
   "implications": [
     {
       "id": "imp-acm-arriva-paris-comp",
@@ -5322,7 +5322,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Delaying the 4.7% fare rise to 1 June 2027 protects short-term ridership, but leaves NS's 2027 revenue path dependent on parliamentary budget talks for the remaining seven months.",
-      "belief_delta": "Previously assumed the 2027 tariff indexation would take effect on 1 January to anchor NS's budget; postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.",
+      "belief_delta": "Postponing the 4.7% rise to June leaves seven months of revenue dependent on parliamentary negotiation.",
       "changes": [
         {
           "node_id": "pro-tariff-index",
@@ -5361,7 +5361,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-ns",
-    "checked_at": "2026-12-30T23:08:22.334Z",
+    "checked_at": "2026-12-31T09:55:21.054Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -5500,6 +5500,8 @@
         "caption": "Machine control, large numbers of sensors and mobile broadband can each be served according to their own needs."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 33.3% of global mobile subscriptions.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Phones, sensors and machines connect by radio to base stations, using new frequency bands that include millimeter waves. The network can be split into separate virtual lanes, called slices, each set up for a different need. It can also process data close to the user, at the network's edge.",
         "The design serves fast mobile broadband, quick and reliable control of machines, and large fleets of simple sensors. Organizations can also run private networks for sites such as factories and ports. Coverage and speed depend on the frequency band and on how densely base stations are placed."
       ],
@@ -5706,6 +5708,8 @@
         "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile robots and driverless tractors move bags and cargo around the aircraft, robotic arms handle loads, and drones inspect the airframe. Computer vision and machine learning let these machines recognize what is around them and carry out each task consistently.",
         "The aim is a shorter stop on the ground, with cleaning, loading and inspection running side by side. Machines also take over strenuous manual work, which leaves ground staff to supervise and to handle the exceptions."
       ],
@@ -5763,13 +5767,15 @@
       ]
     },
     "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9": {
-      "level": 7,
+      "level": 8,
       "explainer": "ai-supply-chain-orchestration",
       "explainer_text": {
         "headline": "AI agents turn live data into new logistics plans, with minimal human intervention.",
         "caption": "During a disruption, the system can reroute shipments and reallocate inventory while meeting cost and service targets."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Each agent in a supply chain orchestration system handles one task, such as routing, inventory placement, carrier selection or exceptions. A central layer coordinates the agents around business goals. They read shipment, sensor, weather and demand data, simulate possible responses and compare the trade-offs. Chosen actions pass to the systems that execute them, within limits the organization sets.",
         "The job is to replan quickly when a port closes, a storm hits or demand spikes, by rerouting shipments or moving stock. Unlike fixed planning cycles, the agents adjust the plan continuously, while people can keep authority over high-impact decisions."
       ],
@@ -5812,6 +5818,16 @@
           "source": {
             "url": "https://cordis.europa.eu/article/id/88697-feature-stories-intelligent-cargo-for-more-efficient-greener-logistics",
             "title": "Intelligent cargo for more efficient, greener logistics"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-10-15",
+          "event": "One Network Enterprises announced availability of a new version of its supply chain network for the logistics industry, powered by NEO intelligent agents, with a control tower that automates issue resolution.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/one-network-enterprises-delivers-product-and-service-enhancements-to-its-supply-chain-business-network-for-the-logistics-industry-300938495.html",
+            "title": "One Network Enterprises Delivers Product and Service Enhancements to Its Supply Chain Business Network for the Logistics Industry"
           }
         }
       ],
@@ -5856,6 +5872,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -5920,6 +5939,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -5986,6 +6007,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -6087,6 +6110,8 @@
     "tech:5g-6g-network-infrastructure-20311af5-6254-4e4a-bacd-f6410f94c9bb": {
       "level": 9,
       "description": [
+        "It is fully proven, and it is the standard choice: 65.4% of South Korea population.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile infrastructure splits into two main parts. The radio access network links phones and other devices to antenna sites. Behind it, the core network handles calls, data sessions, services and the movement of users between locations. In the fifth generation, the core consists of software functions that offer services to each other.",
         "These networks give mobile devices higher data rates and shorter delays, and they support dense fields of connected machines. The sixth generation is meant to add sensing of the surroundings and closer use of artificial intelligence."
       ],
@@ -6181,6 +6206,8 @@
         "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 63% of global airlines surveyed.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "The recovery system takes in the state of flights, aircraft, crews and passengers after a disruption. Optimization algorithms and machine learning compare many possible plans, such as swapping aircraft or canceling one flight to protect others. Each plan must respect crew duty limits, maintenance windows and gate availability, and controllers approve one from a ranked list.",
         "Its job is to limit the knock-on effects of a disruption on the whole network. Manual recovery depends on experienced controllers working under time pressure, while the software can weigh far more options in the same window."
       ],
@@ -6235,6 +6262,8 @@
         "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
         "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
       ],
@@ -6309,6 +6338,8 @@
         "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A camera at the e-gate captures the traveler's face, and recognition software compares it with the photo in an electronic passport or an enrolled database. Some gates also check fingerprints or irises. The barrier stays locked until the match succeeds, then opens automatically.",
         "E-gates process travelers without an officer checking each one, so border staff can concentrate on exceptions and security oversight."
       ],
@@ -6450,6 +6481,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -6462,6 +6495,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -6558,6 +6593,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -6644,8 +6681,10 @@
         "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
       },
       "description": [
-        "Micromobility vehicles carry one rider or a small load, often with an electric motor that drives or assists the wheels. They are privately owned or shared through fleets, with or without docking stations. Shared fleets use connected telematics to track their vehicles, and swappable batteries let an empty pack be exchanged for a charged one.",
-        "They replace short car trips and delivery vans, and connect riders to rail and bus lines. Their small size lets them move through crowded streets and take little parking space. The same light, slow design confines them mainly to short distances."
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A micromobility vehicle carries one rider or a small load, often with an electric motor that drives or assists the wheels. People own these vehicles or share them through fleets, with or without docking stations. Shared fleets track them through connected telematics, and swappable batteries let an empty pack be exchanged for a charged one.",
+        "These vehicles can replace short car trips and delivery vans, and connect riders to rail and bus lines. Their small size lets them move through crowded streets and park in little space. The same light, low-speed design confines them mainly to short distances."
       ],
       "history": [
         {
@@ -6720,6 +6759,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6796,6 +6837,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -6890,6 +6933,8 @@
         "caption": "Procedures and emergencies can be rehearsed without risking downtime or safety, and competencies are logged for audits."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "A game engine renders a factory, warehouse, hospital or other complex site as an interactive space. Data from physical sensors can feed the model through a digital twin, a live virtual counterpart, so virtual machines show the state of real ones. Trainees work through tasks alone or as a networked team, while the software records reaction times and errors.",
         "The platform lets workers practice equipment shutdowns, emergency responses and other critical procedures without stopping production or risking injury. Branching scenarios test decisions under pressure, and training records document each worker's skills for audits. Its limit is upkeep: the virtual site and its lessons need maintenance to stay useful."
       ],
@@ -6996,6 +7041,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -7072,6 +7119,9 @@
         "caption": "Water utilities are exploring this to reduce water loss and preserve the road surface above."
       },
       "description": [
+        "It works in realistic test conditions, and use is still limited to pilots: 3 pilot sites in the European Union.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Dependencies.",
         "Robots carry sensors and repair tools to public assets: ground vehicles work on roads, drones inspect bridges and crawlers move through pipes and culverts. The sensors pick up cracks, potholes and other weak spots. A repair tool then treats the damage, for example by sealing a crack or placing asphalt in a scanned pothole.",
         "The aim is to fix faults while they are small, instead of waiting for a scheduled inspection or a failure. Repairs made early are simpler and disrupt the public less. Crawlers can also reach pipes and culverts that are too small or hard to access for people."
       ],
