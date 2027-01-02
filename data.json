@@ -5781,23 +5781,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-07",
-          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
-          "confidence": "low",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
-            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2003-08",
-          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
+          "reached_on": "1993",
+          "event": "Tuomas Sandholm reported TRACONET, a distributed system in which agents for the dispatch centres of different transport companies automatically coordinated vehicle routing by bidding for deliveries, with test results on real data.",
           "confidence": "medium",
           "source": {
-            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
-            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
+            "url": "https://mlanthology.org/aaai/1993/sandholm1993aaai-implementation",
+            "title": "An Implementation of the Contract Net Protocol Based on Marginal Cost Calculations (AAAI 1993)"
           }
         },
         {
@@ -6262,8 +6252,8 @@
         "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
       },
       "description": [
-        "It works in real use, but use is still limited to pilots.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
         "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
       ],
@@ -6485,6 +6475,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
